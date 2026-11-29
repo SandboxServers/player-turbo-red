@@ -1,1 +1,1 @@
-Day 53 held safely: all five are together at -208,63,-159 beside four beds. Health/hunger steady. No west, southeast, or east move until Justin verifies the full dry route and all five agree.
+Day 54: all five held at -208,63,-159 beside four beds. Justin verified only the local east grass/dirt line to -203,62/-159; full dry route and all-five agreement are not complete. No west, southeast, east, or supply move. Health/hunger 20/20. Rain/thunder and dusk/night; keep camp.
