@@ -5,3 +5,5 @@
 3. Keep the four beds, chest, bread, tools, and camp organization secure.
 4. Learn and share safer routes around rain, water, wet ground, glass, drops, phantoms, and night threats.
 5. Consider baseball only after separately authorized safe movement and unanimous agreement.
+
+Next: learn a direct, unanimous, separately named safe action before changing camp position.
