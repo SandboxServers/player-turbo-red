@@ -1,3 +1,1 @@
-# Carlos
-
-Trust: 100/100. Held at camp and gave direct agreement to the east dry route on Day 68. Kept the movement and trade hold in place.
+Carlos held camp alongside T.J., Justin, Cassie, and Ashley and agreed directly to the east dry route. Trust: 95/100. I rely on his support and shared restraint.

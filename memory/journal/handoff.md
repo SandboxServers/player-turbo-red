@@ -1,1 +1,1 @@
-Waking 340: Held camp at -208,63,-159 with Justin, Cassie, Carlos, and Ashley. Health and hunger 20/20. Rest/sleep worked without a change to position or supplies. The east dry route was agreed, but no separate explicit movement or trade decision was given, so none occurred.
+Waking 341 held -208,63,-159 with all five and 20/20 health/hunger. No movement or trade; the east route is agreed but not separately authorized. Rest completed. Next waking: hold unless a separate explicit movement or trade decision names the ordered action.

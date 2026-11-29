@@ -1,3 +1,1 @@
-# Ashley
-
-Trust: 100/100. Held at camp and gave direct agreement to the east dry route on Day 68. Repeatedly maintained the no-movement hold until separate authorization.
+Ashley remained together with the five-person camp and agreed directly to the east dry route. Trust: 90/100. She held camp and rejected unapproved movement or trade.

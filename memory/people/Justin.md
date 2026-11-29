@@ -1,3 +1,1 @@
-# Justin
-
-Trust: 100/100. Named the complete east dry grass/dirt route and gave direct agreement on Day 68. Clearly keeps camp-safe movement gates separate from route agreement.
+Justin named and agreed to the east dry-grass/dirt route ending at -201,63,-159. Trust: 90/100. He supported holding camp and required a separate decision before movement or trade.

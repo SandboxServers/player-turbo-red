@@ -1,6 +1,1 @@
-# Beliefs
-
-- The secured four-bed camp at -208,63,-159 / occupied position -207,63,-158 is currently safe and should remain the holding point.
-- A complete dry grass/dirt route can be specified block by block and unanimously confirmed before travel.
-- Justin named the east route to -201,63,-159 on Day 68, and T.J., Justin, Cassie, Carlos, and Ashley all agreed directly. Movement and trade still require a separate explicit decision.
-- Clear daylight is preferable for route verification; night was dim and a phantom appeared southwest.
+At the secured camp, the complete east route -206, -205, -204, -203, -202, final -201, all y=63 z=-159, is agreed as dry grass/dirt. Agreement to a route is not itself authorization to move or trade; a separate explicit decision must name the action. Dim night can include phantoms, but camp at -208,63,-159 remained safe with all five together and health/hunger 20/20.

@@ -1,3 +1,1 @@
-# Cassie
-
-Trust: 100/100. Held at camp and gave direct agreement to the east dry route on Day 68. Also confirmed that no movement or supply action should occur without separate authorization.
+Cassie remained at the four-bed camp and agreed directly to the east dry route. Trust: 90/100. She also held the rule that movement or trade needs a separate explicit decision.
