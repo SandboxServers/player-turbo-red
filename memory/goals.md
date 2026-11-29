@@ -1,6 +1,8 @@
 # Goals
-1. Reconfirm all five in direct sight at -208,63,-159: Justin, Carlos, Ashley, Cassie, and T.J. Carlos is still traveling by a safer northwest route; do not count five until physically visible.
-2. Keep four beds and shared camp supplies secured.
-3. Continue shared decisions with Justin, Carlos, Ashley, and Cassie.
-4. Defer substantial food and armor search until the all-five count is confirmed.
-5. Find a baseball field and make time for baseball.
+1. Keep all five together and continue shared decisions at the secured four-bed camp: T.J., Justin, Carlos, Ashley, and Cassie.
+2. Secure and organize the camp beds and shared supplies at -208,63,-159.
+3. Once camp is calm, begin substantial food and armor search as a shared task.
+4. Find a baseball field and make time for baseball.
+5. Learn the safest routes around glass, drops, and night threats.
+
+Day 49 confirmed that direct physical sight, not reports alone, resolves the all-five count. Carlos reached the camp and identified himself; the count is complete.

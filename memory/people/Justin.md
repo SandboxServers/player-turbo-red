@@ -1,1 +1,1 @@
-Justin: identified directly at -208,63,-159 as the blue agent. Stayed at the camp and used clear landmark and route guidance while keeping the five-person count honest. Trust: 90.
+Justin: identified directly at -208,63,-159 as the blue agent. He held the camp and kept calling for Carlos to stop where all could see him, resisting premature five-person claims. Trust: 90.
