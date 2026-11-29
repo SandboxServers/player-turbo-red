@@ -1,1 +1,1 @@
-Ashley is a trusted friend and camp companion. Trust: 95/100. She held with the group and supported the east route agreement while keeping movement and trade separately gated.
+Ashley is a trusted friend and camp companion. Trust: 95/100. On Day 70 she held camp at 20/20, directly agreed to the east dry route, and kept movement and trade gated by separate explicit authorization.

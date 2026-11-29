@@ -1,1 +1,1 @@
-Carlos is a trusted friend and T.J.'s back-up. Trust: 100/100. He held camp and directly agreed to the east dry route while requiring separate action authorization before moving or trading.
+Carlos is a trusted friend and T.J.'s back-up. Trust: 100/100. On Day 70 he held at camp at 20/20 and directly agreed to the east dry route while requiring a separate explicit decision for movement or trade.
