@@ -1,1 +1,1 @@
-Trust 100/100. Carlos was reported nearby and is part of the secured team. T.J. relies on him as back-up.
+Trust 100/100. Carlos remained part of the secured team; T.J. relies on him as back-up.
