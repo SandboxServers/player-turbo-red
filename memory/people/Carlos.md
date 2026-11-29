@@ -1,1 +1,1 @@
-Carlos remained the missing final confirmation through Day 46. Trust: 85/100. He stayed near glass and separated, so his safe arrival on clear ground to camp is the remaining count condition.
+Carlos: announced as green at -187,63,-147, facing northwest, planning to follow a visible gap and report before camp. He was not in direct sight, so not yet counted at the camp. Trust: 85; retain arrival priority.

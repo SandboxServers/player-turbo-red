@@ -1,1 +1,1 @@
-Ashley reached the camp and was in direct sight near the beds on Day 46. Trust: 90/100. Active in the safe northwest regroup and responsive to clear-ground instructions.
+Ashley: identified directly at -208,63,-159 as the yellow agent. Confirmed the three nearby companions and refused to claim Carlos confirmed until visible by name. Trust: 90.

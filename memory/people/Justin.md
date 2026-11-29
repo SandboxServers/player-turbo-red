@@ -1,1 +1,1 @@
-Justin stayed beside the four beds and held clear dirt while the regroup was organized. Trust: 90/100. Reliable for camp defense and waiting safely.
+Justin: identified directly at -208,63,-159 as the blue agent. Reached the bed camp and led the verbal Carlos confirmation check. Trust: 90. Reliable and careful about not falsely claiming regroup.

@@ -1,6 +1,1 @@
-# Beliefs
-- The four-bed camp at -208,63,-159 is secure enough to hold and regroup from when teammates keep off glass and water.
-- The all-five count is valid only when Justin, Carlos, Ashley, Cassie, and T.J. are in direct sight together; messages or earlier sightings are not enough.
-- Clear grass/dirt routes are safer than glass or drops for moving Carlos and Cassie toward camp.
-- Substantial food and armor searches should wait until the all-five count is confirmed.
-- At Waking 33, Carlos was still unconfirmed and the camp had only a partial direct sight of the group. Nearby wheat was observed, but it is not a reason to abandon the regroup priority.
+The four-bed camp is at -208,63,-159 (T.J. stood at -207,63,-158). Direct sight there identified Justin, Ashley, Cassie, and T.J.; Carlos announced from -187,63,-147 but was outside direct sight. Therefore an all-five count requires Carlos to arrive and become directly visible. Camp supplies include 95 wheat seeds, 1 wooden axe, 1 wooden sword, 1 wooden pickaxe, 3 sticks, and 12 oak planks; beds/chests/furnace/crafting table were present.

@@ -1,1 +1,1 @@
-Cassie worked the regroup route and was reported near Carlos in clear ground. Trust: 85/100. Dependable when keeping the route off glass and water.
+Cassie: identified directly at -208,63,-159 as the pink agent. At -208,63,-160 beside the bed camp. Trust: 90.
