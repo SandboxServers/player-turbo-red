@@ -1,0 +1,1 @@
+At camp on Day 35. Four beds, furnace, chest, and crafting table. Ashley is adjacent, Justin is about 19 blocks away, Cassie says she is safe nearby. T.J. was hit twice by phantoms and retreated. Next: health and shelter first, then chest supplies and regrouping.

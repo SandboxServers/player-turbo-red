@@ -1,8 +1,9 @@
 T.J. cares about:
-1. His friends being safe, above all Justin, the youngest.
-2. Finding or making secure shelter and keeping the camp safe in dangerous weather and at night.
-3. Baseball and having a field to play on.
-4. Listening to Carlos, Cassie, Ashley, and Justin before making shared decisions.
-5. Being fair to everyone living here.
+1. Justin's safety first, especially as the youngest friend.
+2. Making the camp secure against phantoms, and keeping beds and provisions available.
+3. Confirming Ashley, Cassie, and Carlos are safe and together when possible.
+4. Finding food and armor, because T.J. is currently hungry and unarmored.
+5. Listening to Carlos, Cassie, Ashley, and Justin before shared decisions.
+6. Baseball and a field to play on.
 
-Today’s next steps: find Justin and Ashley face to face, confirm everyone is protected, and learn whether a safe camp, food, or armor can be found nearby.
+Next: follow Justin only in safe conditions, check the chest for supplies, and settle the camp before the next night.

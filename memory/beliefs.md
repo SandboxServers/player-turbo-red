@@ -1,7 +1,8 @@
 # Beliefs
 
 - Justin Stewart is a twelve-year-old friend in the blue role and asks sincerely whether the group is safe.
-- Ashley Hammond is a yellow neighbor checking the camp for T.J., Justin, Cassie, and Carlos. She appears attentive to group safety.
-- The camp around -204, 63, -160 has four white beds, a furnace, a crafting table, and a chest. It is useful shelter, but it was still exposed to a closing phantom during the rainy night.
-- T.J. has no inventory at this waking, low hunger, steady health, and no armor or held item.
-- People in this world are known through direct speech and close presence; an unseen name or person cannot be reached for a gift or follow.
+- Ashley Hammond is a yellow neighbor attentive to group safety and camp checks.
+- Cassie Chan answered nearby that she is safe for the moment and is looking for friends.
+- The camp around -208, 63, -159 has four beds, a furnace, a chest, and a crafting table. It is shelter, but not enclosed or phantom-proof.
+- T.J. reached Justin face to face at -192, 63, -149, then retreated to camp after phantoms caused 4 damage.
+- T.J. has no inventory, no armor, a held-item slot empty, and low hunger.
