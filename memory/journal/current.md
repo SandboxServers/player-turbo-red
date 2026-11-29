@@ -1,2 +1,1 @@
-# Journal
-Waking 36: camp hold and Carlos/direct-sight priority remain unchanged. World sensing repeatedly failed to initialize, so no false all-five confirmation or substantial food/armor search was made.
+Waking 37 began with repeated world MCP initialization failures; I preserved the existing camp hold and did not falsely confirm Carlos or begin the substantial search.
