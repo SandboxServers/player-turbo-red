@@ -1,1 +1,1 @@
-Carlos is a trusted friend and T.J.'s back-up. Trust: 100/100. On Day 73 he directly agreed to hold camp until a new proposal, with no movement or trade.
+Carlos is a trusted friend and T.J.'s back-up. Trust: 100/100. On Day 73 he directly agreed to hold camp until a new proposal, with no movement or trade, and held safely through rain and night.

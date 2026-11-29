@@ -1,1 +1,1 @@
-Justin is a trusted friend and camp companion. Trust: 95/100. On Day 73 he proposed and agreed to holding the camp until a new proposal, with no movement or trade, and all five agreed directly.
+Justin is a trusted friend and camp companion. Trust: 95/100. On Day 73 he proposed and agreed to holding the camp until a new proposal, with no movement or trade, and all five agreed directly. He held safely through rain and night.
