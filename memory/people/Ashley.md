@@ -1,1 +1,1 @@
-Ashley: fellow friend and camp-holder. Trust: 95/100. Yellow at camp; held all five together and rejected the glass east line and all route moves without full confirmation.
+Ashley, trusted 95/100. She directly held at the four-bed camp on Day 56 and confirmed the rejected east glass, rejected west water, and need for Justin’s complete bearing.

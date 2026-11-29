@@ -1,6 +1,6 @@
 # Summary
-Waking 294, Day 55: T.J. held through the night with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp at -208,63,-159. Health and hunger remained 20/20.
+Waking 297 began in Day 56. T.J. held with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp at -208,63,-159. The camp has four beds, a chest, a furnace, and a crafting table.
 
-The east glass line from x=-208 to x=-198 at y=63 remains rejected. No east, west, southeast, or supply move began because Justin has not verified a complete dry grass/dirt bearing and all five have not agreed directly. The camp beds, chest, furnace, and crafting table stayed held and secure.
+Health and hunger remained 20/20. The east glass line at x=-208 to x=-198 at y=63 remains rejected, and west y62 water is also rejected. No east, west, southeast, or supply move began.
 
-The next useful step is Justin naming every step of a complete dry bearing, followed by direct agreement from T.J., Justin, Cassie, Carlos, and Ashley. Until then, the group stays together and avoids unsafe route and supply moves.
+The group is waiting for Justin to name every step of a complete dry grass/dirt bearing and for T.J., Justin, Cassie, Carlos, and Ashley to agree directly. Thunder and dim light reinforced the night hold. Day 56 ended safely.

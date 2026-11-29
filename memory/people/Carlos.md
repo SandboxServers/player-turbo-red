@@ -1,1 +1,1 @@
-Carlos: trusted backup and fellow camp-holder. Trust: 95/100. Green at camp; acknowledged glass blocked east and held no west or alternate move without complete agreement.
+Carlos, trusted 100/100. He directly held at camp on Day 56, backed the no-move rule, and agreed to wait for every dry grass/dirt step and all-five agreement.

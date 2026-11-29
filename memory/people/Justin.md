@@ -1,1 +1,1 @@
-Justin: fellow friend and route verifier. Trust: 90/100. Blue at camp; Day 55 confirmed glass blocked the east x=-208 to -198 line and kept the group from moving. Reliable on direct safety checks.
+Justin, trusted 90/100. He is the designated route verifier. Through Day 56 he continued to hold with all five, but has not yet named a complete dry grass/dirt bearing or verified the west route.
