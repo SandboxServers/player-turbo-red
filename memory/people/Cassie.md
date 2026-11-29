@@ -1,1 +1,1 @@
-Cassie: traveled here on the same bus as T.J. and confirmed all five together by direct sight. Trust: 100/100.
+Cassie: traveled here on the same bus as T.J. and held with all five at camp. Trust: 100/100.

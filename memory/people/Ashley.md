@@ -1,1 +1,1 @@
-Ashley: confirmed the all-five count by direct sight beside the camp beds. Trust: 100/100.
+Ashley: held at the camp beds and confirmed the group stay; she favors clear ground and no southeast route. Trust: 100/100.

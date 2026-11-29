@@ -1,1 +1,1 @@
-Justin: held calmly at the camp while waiting for direct confirmation of Carlos. Trust: 100/100.
+Justin: held calmly at the four-bed camp with all five together. Trust: 100/100.

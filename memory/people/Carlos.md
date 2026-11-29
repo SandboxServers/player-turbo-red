@@ -1,1 +1,1 @@
-Carlos: warm and dependable. He identified himself directly at the four-bed camp and completed the honest all-five count. Trust: 100/100.
+Carlos: warm and dependable. He backed up the camp hold and the all-five count. Trust: 100/100.
