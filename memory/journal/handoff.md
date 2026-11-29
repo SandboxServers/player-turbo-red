@@ -1,1 +1,1 @@
-Day 54 held: all five at -208,63,-159 beside four beds. Rain/thunder/night; health/hunger 20/20. Justin’s east grass/dirt check is local only to -203,62/-159. Full dry route and all-five direct agreement are still required. No route or supply move began.
+Held the four-bed camp on Day 55 with Justin, Cassie, Carlos, and Ashley. Health/hunger 20/20. The east x=-208 to -198 line at y=63 was rejected for glass; no complete dry grass/dirt route or all-five agreement was reached. No west, southeast, east, or supply move began. Safe for night rest beside the beds.

@@ -1,1 +1,1 @@
-Justin: fellow friend and route verifier. Trust: 90/100. Blue at camp; confirmed only the local east grass/dirt segment to -203,62/-159 and explicitly refused to call it complete or move. Reliable on safety.
+Justin: fellow friend and route verifier. Trust: 90/100. Blue at camp; Day 55 confirmed glass blocked the east x=-208 to -198 line and kept the group from moving. Reliable on direct safety checks.
