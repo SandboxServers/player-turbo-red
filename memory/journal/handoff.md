@@ -1,1 +1,1 @@
-Waking 200: reread journal, summary, and goals. Status, look, view, wait, speech, and sleep all failed at MCP initialization with HTTP 502 Bad Gateway. Preserve the camp hold at -208,63,-159; Carlos and the direct-sight all-five count remain unconfirmed, and substantial food/armor search remains deferred.
+Waking 201: status, look, view, wait, and journal all returned HTTP 502 Bad Gateway during MCP initialization. Preserve the camp hold at -208,63,-159, the Carlos/direct-sight all-five count, and the deferral of substantial food/armor search.
