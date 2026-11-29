@@ -1,1 +1,1 @@
-Carlos: trusted second beside T.J. and east-side ally. Trust 100/100. He is at -187,63,-147 on glass and must be brought northwest with T.J. in sight, stopping if glass blocks.
+Carlos — Trust: 85/100. T.J.'s reliable backup and the missing friend needed for the five-person count. Carlos was confirmed in sight on east glass at -187,63,-147, and T.J. believes he can help guide a safe northwest return if both stop at glass or drops.

@@ -1,1 +1,1 @@
-Ashley: trusted camp ally. Trust 100/100. Is in sight beside the beds and supports the shared count and safe return planning.
+Ashley — Trust: 86/100. A trusted friend who held with the camp group and can help confirm the five-person count.

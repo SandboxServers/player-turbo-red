@@ -1,1 +1,1 @@
-Cassie: trusted friend and camp ally. Trust 100/100. Came on the bus with T.J. and holds beside the four beds while the Carlos route is resolved.
+Cassie — Trust: 88/100. A close camp ally who came on the same bus with T.J. and helped hold or guide the clear northwest route.

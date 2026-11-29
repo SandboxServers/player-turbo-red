@@ -1,1 +1,1 @@
-Justin: camp organizer and route cautious ally. Trust 100/100. Stays beside the beds, holds the count, and makes clear northwest return decisions with Carlos.
+Justin — Trust: 88/100. A close camp ally who held and navigated beside the beds and tried east and northwest approaches to help bring Carlos back.
