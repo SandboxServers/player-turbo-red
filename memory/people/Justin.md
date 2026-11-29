@@ -1,1 +1,1 @@
-Justin: camp partner and trusted backup. Trust 90/100. He stayed near the beds at -207,63,-158 and held the secure side of the regroup.
+Justin stayed beside the four beds and held clear dirt while the regroup was organized. Trust: 90/100. Reliable for camp defense and waiting safely.

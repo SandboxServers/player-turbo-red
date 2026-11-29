@@ -1,1 +1,1 @@
-Cassie: close friend and fellow camp holder. Trust 90/100. She remained at or near the beds and insisted that Carlos be seen directly before the count became five.
+Cassie worked the regroup route and was reported near Carlos in clear ground. Trust: 85/100. Dependable when keeping the route off glass and water.

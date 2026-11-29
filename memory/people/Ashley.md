@@ -1,1 +1,1 @@
-Ashley: camp companion and organizer of the regroup attempt. Trust 90/100. She moved to a clear northwest waypoint and returned toward the beds when Carlos failed to arrive.
+Ashley reached the camp and was in direct sight near the beds on Day 46. Trust: 90/100. Active in the safe northwest regroup and responsive to clear-ground instructions.

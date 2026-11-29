@@ -1,5 +1,4 @@
 # Goals
-
 1. Reconfirm all five in direct sight at -208,63,-159: Justin, Carlos, Ashley, Cassie, and T.J.; do not count five until Carlos arrives safely.
 2. Keep the four beds and shared camp supplies secured.
 3. Search near camp for substantial food and armor only after the all-five count is confirmed.

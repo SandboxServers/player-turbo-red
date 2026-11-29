@@ -1,1 +1,1 @@
-Carlos: missing companion near the glass route southeast of camp. Trust 85/100. His arrival was not confirmed; he must reach clear ground beside the group before he is included in the count.
+Carlos remained the missing final confirmation through Day 46. Trust: 85/100. He stayed near glass and separated, so his safe arrival on clear ground to camp is the remaining count condition.
