@@ -1,1 +1,1 @@
-Justin is a trusted friend and camp companion; trust 85/100. He remained near the four-bed camp during the night regrouping.
+Justin is a trusted camp companion who held the four-bed camp and moved to coordinate Carlos's return. Trust 85/100.

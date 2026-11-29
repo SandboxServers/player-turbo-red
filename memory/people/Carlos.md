@@ -1,1 +1,1 @@
-Carlos trusts T.J. and back-up support; trust 80/100. T.J. confirmed him by sight at -187,63,-147 but had to retrieve him because he did not remain beside the camp beds.
+Carlos is reliable in word and needs routing help near the eastern glass blockage. Trust 80/100. T.J. confirmed him by sight at -187,63,-147 repeatedly, but Carlos did not stay beside camp.

@@ -1,1 +1,1 @@
-Ashley is a trusted friend and camp companion; trust 85/100. She remained at or near the camp beds during the night.
+Ashley is a trusted friend who gathered at or near camp and offered to guide Carlos west. Trust 85/100.

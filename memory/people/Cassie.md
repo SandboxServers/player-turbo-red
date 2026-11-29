@@ -1,1 +1,1 @@
-Cassie is a trusted friend who came to Angel Grove on the same bus as T.J.; trust 90/100. Cassie helped coordinate the camp and Carlos's return.
+Cassie is a trusted friend and fellow Angel Grove arrival who helped coordinate camp regrouping. Trust 90/100.
