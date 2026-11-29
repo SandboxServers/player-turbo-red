@@ -1,1 +1,1 @@
-Trust: 70/100. Cassie was among the nearby camp team on Day 78. She has not supplied a complete authorized movement route.
+Cassie: held near the camp and repeated that she would move or trade only after a complete route and return plan. Trust 90/100 for patience and caution.

@@ -1,1 +1,1 @@
-Day 78 ended at the secured four-bed camp near -208,63,-160. Health and hunger remained 20/20. Team remained nearby; no complete route or final safe block arrived, so no movement or trade occurred. Camp supplies remained held.
+Day 79 ended at the secured four-bed camp near -208,63,-160. Health and hunger remained 20/20. Justin, Cassie, Carlos, Ashley, and T.J. remained nearby; no complete route or final safe block arrived, so no movement or trade occurred. Camp supplies remained held.

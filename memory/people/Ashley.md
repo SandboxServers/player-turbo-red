@@ -1,1 +1,1 @@
-Trust: 70/100. Ashley was nearby in the camp team on Day 78 and held at the four beds. No complete route or return plan arrived.
+Ashley: held beside the four beds through thunder and dim light and made no move or trade without a complete route and return plan. Trust 90/100 for shared caution.

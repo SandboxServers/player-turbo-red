@@ -1,1 +1,1 @@
-Trust: 75/100. Carlos is the teammate T.J. relies on for backing. He was not confirmed directly visible in the final camp look on Day 78.
+Carlos: held with the camp team on Day 79 and asked for a complete dry route, final safe block, and return plan. Trust 90/100; he consistently backs safe camp holding.

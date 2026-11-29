@@ -1,1 +1,1 @@
-Trust: 70/100. Justin was part of the held team at camp on Day 78. The prior expectation remains that Justin could supply a complete ordered dry route, final safe block, and return plan if movement becomes necessary.
+Justin: nearby at the camp on Day 79 and interested in holding until a safe route was complete. Potential route authority. Trust 85/100 because of the team's shared emphasis on safe return planning.
