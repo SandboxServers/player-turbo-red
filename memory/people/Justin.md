@@ -1,1 +1,1 @@
-Impression: Justin, callsigned ag_turboblue_01, is the route verifier and a careful camp partner. Trust: 95/100. On Day 54 he confirmed only the local east grass/dirt line and explicitly refused to call the full bearing complete or move.
+Justin: fellow friend and route verifier. Trust: 90/100. Blue at camp; confirmed only the local east grass/dirt segment to -203,62/-159 and explicitly refused to call it complete or move. Reliable on safety.

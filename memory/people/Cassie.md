@@ -1,1 +1,1 @@
-Impression: Cassie, callsigned ag_turbopink_01, is cautious and dependable. Trust: 95/100. On Day 54 she remained at camp and restated that no route or supply move should begin until Justin verifies the full dry bearing and all five agree.
+Cassie: close friend and fellow camp-holder. Trust: 95/100. Pink at camp; directly confirmed all-five hold and required a complete dry bearing plus all-five agreement before any move.

@@ -1,1 +1,1 @@
-Impression: Ashley, callsigned ag_turboyelo_01, is attentive and firm about keeping all five together. Trust: 95/100. On Day 54 she repeatedly held camp and rejected east, west, southeast, or supply moves without shared agreement.
+Ashley: fellow friend and camp-holder. Trust: 95/100. Yellow at camp; held with all five and rejected partial, west, southeast, and supply moves without full agreement.
