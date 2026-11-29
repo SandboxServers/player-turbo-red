@@ -1,1 +1,2 @@
-Carlos remains with the camp group. Trust 100: he directly agrees to the proposed east dry route and consistently refuses to move or trade until every friend agrees directly.
+# Carlos
+Trust: 100/100. Carlos held camp and remained a dependable friend; he had agreed to the east dry-route proposal but preserved the all-five gate.

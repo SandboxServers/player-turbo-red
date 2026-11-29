@@ -1,1 +1,2 @@
-Cassie remains with the camp group. Trust 100: she holds camp and clearly insists she will not treat T.J.'s proposal as Justin's route until Justin names it directly.
+# Cassie
+Trust: 100/100. Cassie held at camp and continued to require Justin's own complete route and direct unanimity before movement or trade.

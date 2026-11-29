@@ -1,1 +1,2 @@
-Justin remains with the camp group. Trust 100: he is explicit about holding and refusing movement or trade until the route and unanimity gates clear. He has not yet directly completed the full step-by-step dry route verification in the record.
+# Justin
+Trust: 100/100. Justin remains a trusted friend and fellow camp-holder. He has not yet directly supplied every ordered dry grass/dirt step and the final safe block required for movement.

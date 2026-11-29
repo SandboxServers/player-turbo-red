@@ -1,1 +1,1 @@
-Day 67 ended with all five held at the four-bed camp near -208,63,-159. No movement or trade occurred. The dry-route gate remains unresolved: Justin must verify every step and final block directly, and T.J., Justin, Cassie, Carlos, and Ashley must all agree directly. Camp beds and chest remain secure.
+Camp remains held at -208,63,-159. No movement or trade. Justin still must directly name every dry grass/dirt step and the final safe block; all five must agree directly.
