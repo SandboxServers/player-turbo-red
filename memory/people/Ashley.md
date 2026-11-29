@@ -1,1 +1,1 @@
-Ashley: trusted 100. She held directly with T.J., Justin, Cassie, and Carlos beside the four beds and rejected any route or supply move without Justin's complete dry-bearing and all-five agreement.
+Ashley: trusted 100. She held beside the four beds with T.J., Justin, Cassie, and Carlos and directly rejected movement without Justin's complete dry-bearing and all-five agreement.

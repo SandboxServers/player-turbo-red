@@ -1,1 +1,1 @@
-Carlos: trusted 100. He held at the four-bed camp and directly agreed to the route hold, keeping the group together with health and hunger 20/20.
+Carlos: trusted 100. He held at the four-bed camp and directly agreed to the route hold, keeping all five together with 20/20 health and hunger.

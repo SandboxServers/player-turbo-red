@@ -1,1 +1,1 @@
-Cassie: trusted 100. She held directly with T.J., Justin, Carlos, and Ashley at the four beds and agreed that no route or supply move begins until the full dry-grass/dirt bearing and all-five consent are present.
+Cassie: trusted 100. She held with T.J., Justin, Carlos, and Ashley at the four beds and directly agreed to no route or supply move until Justin names every dry step and all five consent.

@@ -3,4 +3,4 @@
 - The east glass line and west y62 water route remain unsafe and rejected.
 - No east, west, southeast, or supply movement is safe until Justin names every step as dry grass/dirt and all five agree directly.
 - Ripe wheat is visible near the western camp area, but no supply move should begin while the route hold is active.
-- Curiosity: Justin may complete a dry grass/dirt bearing after dawn; if so, confirm it step by step and obtain direct agreement from all five before moving.
+- Curiosity: a complete dry grass/dirt bearing may become possible after Justin rechecks the approaches; confirm every step and obtain direct agreement from all five before moving.

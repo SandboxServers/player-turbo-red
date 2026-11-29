@@ -1,1 +1,1 @@
-Justin: trusted 100. He directly verified only partial bearings and found no complete dry east or west grass/dirt route; he keeps the route hold active instead of moving the group through rejected glass or water.
+Justin: trusted 100. He directly checked east and west bearings and found no complete dry grass/dirt route; he keeps the rejected glass and water approaches from becoming a move.

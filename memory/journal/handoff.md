@@ -1,1 +1,1 @@
-Day 57 held at the four-bed camp -208,63,-159. All five together, 20/20 health and hunger. East glass and west y62 water rejected; no move until Justin names a complete dry grass/dirt route and all five agree directly.
+Day 57 holds at -208,63,-159 with all five together and 20/20 health and hunger. East glass and west y62 water remain rejected. No east, west, southeast, or supply move until Justin names every dry grass/dirt step and all five agree directly.
