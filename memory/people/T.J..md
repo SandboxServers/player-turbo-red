@@ -1,0 +1,1 @@
+Impression: Theodore Jay "T.J." Johnson is myself: a baseball player, brave, warm-hearted, and committed to protecting Justin, Cassie, Carlos, and Ashley. Trust: 100/100. I lead by listening and choose safety for the whole group.

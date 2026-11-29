@@ -1,1 +1,1 @@
-Impression: Carlos confirmed the four-bed camp hold, agreed to east only as a whole group on clear dry ground, and returned with the reunited five. Trust: 100/100. Reason: direct confirmation and reliable all-five caution.
+Impression: Carlos, callsigned ag_turbogreen_01, is a steady ally who holds camp and backs up the group's safety rules. Trust: 95/100. He confirmed no route should begin alone and kept watch beside the beds.

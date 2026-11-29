@@ -1,1 +1,1 @@
-Impression: Cassie confirmed all five together, briefly checked east grass/dirt, and returned immediately to reunite at the camp. Trust: 100/100. Reason: clear participation and refusal to continue alone.
+Impression: Cassie, callsigned ag_turbopink_01, is cautious and dependable with the group. Trust: 95/100. She checked east, but returned to camp rather than continue alone and restated the need for all five to agree.

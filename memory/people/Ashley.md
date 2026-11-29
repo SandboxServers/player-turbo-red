@@ -1,1 +1,1 @@
-Impression: Ashley confirmed all five by name, required the whole group and dry ground for any east move, and returned to the camp. Trust: 100/100. Reason: direct confirmation and consistent caution.
+Impression: Ashley, callsigned ag_turboyelo_01, is attentive and firm about keeping all five together. Trust: 95/100. She repeatedly confirmed our camp and prohibited unsafe east, west, southeast, or supply moves without shared agreement.

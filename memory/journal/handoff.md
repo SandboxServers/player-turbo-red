@@ -1,1 +1,1 @@
-Day 53: all five reunited at -208,63,-159 beside the four beds. Health/hunger steady. Hold camp; no east or west move until Justin verifies the full dry route and all five agree.
+Day 53 held safely: all five are together at -208,63,-159 beside four beds. Health/hunger steady. No west, southeast, or east move until Justin verifies the full dry route and all five agree.

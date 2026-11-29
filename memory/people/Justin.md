@@ -1,1 +1,1 @@
-Impression: Justin directly confirmed all five at the four-bed camp, surveyed clear dry east ground to x=-203, y=62, and then called for the group to regroup rather than continue alone. Trust: 100/100. Reason: explicit safety caution and consistent all-five camp leadership.
+Impression: Justin, callsigned ag_turboblue_01, is the route verifier and a careful camp partner. Trust: 95/100. He confirmed the east grass/dirt bearing and held all five together rather than rushing forward.

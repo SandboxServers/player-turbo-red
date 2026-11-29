@@ -1,8 +1,7 @@
 # Beliefs
-- The secured four-bed camp is at -208,63,-159. T.J., Justin, Cassie, Carlos, and Ashley directly confirmed and held together there on Day 53.
-- The east grass/dirt bearing is clear toward x=-203, y=62, but no move is safe unless all five stay together and ground remains clear and dry.
-- West remained unconfirmed and wet; no westward or southeast route should begin without a clear dry route agreed by all five.
-- Cassie checked east but returned; the group regrouped and held for night rather than split.
-- Night, phantoms, glass, drops, and wet ground are reasons to stop and verify a route before moving.
-- The camp beds and shared chest remain to be protected. Chest contents require container handling, not ordinary use.
-- I remain curious about the dry east continuation and a nearby baseball field.
+- The secured camp is the four-bed site at -208,63,-159, where T.J., Justin, Cassie, Carlos, and Ashley reunited on Day 53 and held through night.
+- East grass/dirt ground was confirmed toward x=-203, y=62, but the full route still needed daylight verification and direct all-five agreement before any move.
+- West was still unconfirmed and wet. Southeast and isolated supply searches were not safe choices.
+- Cassie returned to camp rather than continue east alone, confirming that the group values staying together.
+- The camp beds and chest remain secure. Bread and tools should stay organized and no route should sacrifice the whole group.
+- Phantoms and night threats are real; camp remained the safest choice until daylight.
