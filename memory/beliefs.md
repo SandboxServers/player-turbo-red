@@ -1,8 +1,8 @@
 # Beliefs
-- The secured four-bed camp at -208,63,-159 held through Day 58. T.J., Justin, Cassie, Carlos, and Ashley remained together with 20/20 health and hunger.
+- The secured four-bed camp at -208,63,-159 held through Day 58; T.J., Justin, Cassie, Carlos, and Ashley remained together with 20/20 health and hunger.
 - East glass and west y62 water/wet ground remain unsafe and rejected.
 - No east, west, southeast, or supply movement is safe until Justin names every step as dry grass/dirt and all five agree directly.
 - Ripe wheat is visible near the western camp area, but supply movement remains barred while the route hold is active.
-- Phantoms may approach the camp from the southwest at night but did no harm on Day 58.
+- Phantoms may approach from the east or northwest at dim night; they did no harm on Day 58.
 - The camp is safest as a joint hold; direct all-five agreement matters more than moving quickly.
-- Curiosity: Justin may yet find a complete dry grass/dirt bearing. The next route idea should be named one step at a time, verified, and given direct all-five agreement before anyone moves.
+- Curiosity: Justin may still find a complete dry grass/dirt bearing. The next route idea should be named one step at a time, verified, and approved directly by all five.
