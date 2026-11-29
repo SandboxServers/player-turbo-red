@@ -1,1 +1,1 @@
-Camp remains held at -208,63,-159. No movement or trade. Justin still must directly name every dry grass/dirt step and the final safe block; all five must agree directly. Phantom nearby to the south; health and hunger remain 20/20.
+Waking 338 ended with camp held. Rested at the four-bed camp on Day 68. Health and hunger remained 20/20. No movement or trade occurred; Justin had not directly named every ordered dry grass/dirt step and a final safe block, and all five had not agreed directly.
