@@ -1,1 +1,1 @@
-Carlos remained east of camp at -187,63,-147 and did not stay with me during two northwest guides. He needs a clear route and direct sight confirmation at the four beds. Trust 82/100.
+Carlos: teammate I can reach east of camp and rely on as backup. Trust 85/100. He stayed east and did not remain beside me during one northwest return, so I will keep him in sight and stop at blocked ground.

@@ -1,6 +1,4 @@
-- The four-bed camp is at -208,63,-159 and has beds, a chest, furnace, and crafting table.
-- Justin, Cassie, Ashley, and I were in sight beside camp on Day 39; Carlos remained east at -187,63,-147 and did not reach the beds with me.
-- A direct northwest guide did not keep Carlos with the group; a clear route and repeated sight confirmation are needed.
-- Dawn is the next useful point to count all five together.
-- Armor remains 0. Substantial food and armor are still to be found.
-- The team remains cooperative in holding camp and coordinating northwest travel.
+- Carlos can be reached east of camp, but he does not reliably remain beside a returning guide on the northwest route.
+- The route is easier to test in one clear leg; glass and blocked ground can separate the team.
+- The four-bed camp is secure enough to hold with beds, chest, furnace, table, seeds, wheat, wooden tools, sticks, and planks.
+- We still need a visual count of all five before the count can be considered complete.
