@@ -1,7 +1,6 @@
 # Beliefs
 
-- The secured camp at -208,63,-160 has six beds, a furnace, crafting table, and chest nearby.
-- Rain and dim/dusk conditions add risk near water and wet ground.
-- A broad invitation to follow or mine the mountain is not yet a complete route or final safe block.
-- Green and Pink teammates reported water, blocked footing, and the need to clear a path at the mountain dig.
-- T.J. is safest at camp while Cadacious or Justin supplies no complete authorized movement plan.
+- The four-bed camp near -208,63,-160 remained secure through rain and night.
+- Broad mountain-mining language does not authorize T.J. to move; a complete ordered route, final safe block, and return plan are required.
+- Wet ground, water, and dim or rainy conditions make travel less safe and do not justify an unauthorized departure.
+- The camp is brighter and safer than uninstructed travel while teammates are scattered.

@@ -1,3 +1,3 @@
 # ag_turboyelo_01
 
-Nearby teammate at camp, carrying a glass pane. Spoke clearly about holding and waiting for a complete route. Trust: 80/100. T.J. will coordinate with this teammate before moving.
+Ashley in camp. Impression: held at the four beds and declined unauthorized movement or trade without a named safe route and final block. Trust: 85/100; disciplined and safety-minded.
