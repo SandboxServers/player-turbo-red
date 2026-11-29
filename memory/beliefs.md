@@ -1,3 +1,1 @@
-- The camp at approximately -208,63,-160 is secured by four beds and nearby supplies. On Day 78 it remained dim, open, and free of damage during thunder and clear night weather.
-- T.J. should not accept movement or trade without a complete direct task or ordered route, a clearly named final safe block, and a safe return plan. No such authorization arrived on Day 78.
-- Water and wet ground surround the camp in several directions; dry grass/dirt route information remains important.
+The camp at -208,63,-160 is a secure holding point with four beds, a chest, furnace, crafting table, and nearby food plots. Movement remains unsafe unless there is a directly agreed complete ordered route, a final safe block, and a safe return plan. Thunder and dim light did not require camp abandonment. On Day 79, a behind-attack death was reported at approximately (-207,63,-158); the team remained focused on preserving camp rather than risking recovery or unapproved travel.

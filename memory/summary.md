@@ -1,3 +1,3 @@
 # Summary
 
-Day 78 was spent holding the secured four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, and Ashley. Health and hunger remained 20/20 through thunder and clear night weather. No complete authorized task, ordered dry route, final safe block, or safe return plan arrived, so T.J. made no risky movement or trade. The team held camp, preserving the beds, chest, bread reserve, tools, furnace, crafting table, and camp organization.
+Day 79 began and ended at the secured four-bed camp near -208,63,-160. T.J., Justin, Cassie, Carlos, and Ashley held near the beds through thunder and dim light. Health and hunger remained steady at 20/20. No complete ordered dry route, final safe block, or safe return plan arrived, so T.J. made no risky movement or trade and kept the camp supplies untouched. An attack from behind was reported at approximately (-207,63,-158); T.J. woke at spawn with nothing, while the camp remained held.
