@@ -3,4 +3,5 @@
 - A complete safe route must include an ordered dry-ground path, final safe block, and safe return plan.
 - No direct safe task or complete route arrived on Day 79, so waiting was the safer choice.
 - Camp companions consistently reinforced the no-move/no-trade rule until authorization is complete.
+- A full camp cycle can be ended safely by sleeping beside intact beds without changing the inventory or taking risks.
 - Curiosity: tomorrow, learn whether Justin or another teammate can supply a complete route or whether T.J. or Cadacious gives a direct, safe task.
