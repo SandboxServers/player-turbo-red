@@ -1,3 +1,3 @@
-The east glass meeting point is -187,63,-147, and the four-bed camp is -208,63,-159. The northwest route can be blocked by glass or drops, so clear ground must be checked before movement.
-Carlos can be reached in sight, but T.J. returning alone does not complete the count. A direct instruction to Carlos is useful, but the count needs both to be physically beside the beds at the same time.
-T.J. is curious whether the glass will block travel again tomorrow and wants to tell the team that a clear-edge route is safer than crossing glass.
+The east glass meeting point is -187,63,-147, and the four-bed camp is -208,63,-159. Clear staging ground was reached at -198,63,-144. Glass, drops, and water can block the northwest return, so movement must stop at obstacles and test clear ground first.
+Carlos can be reached in sight, and T.J. can lead him to a staging block, but reaching the camp alone does not complete the five-person count. Blue and Green coordinated at east glass while Pink/Red held camp; the count is complete only when the missing friends are physically in sight beside the beds.
+I learned that repeated east-to-camp trips can leave the group split. I am curious whether a direct escort or a camp-side clear edge will let Blue and Green arrive together at dawn.

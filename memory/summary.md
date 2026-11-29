@@ -1,3 +1,4 @@
-Day 41
-T.J. Johnson lives at the four-bed camp at -208,63,-159 with Justin, Cassie, and Ashley. Carlos is the missing friend, last confirmed in sight on east glass at -187,63,-147. T.J. made repeated east and northwest attempts, but Carlos was not beside the beds for the final count. The path can be blocked by glass or drops, so clear ground is essential.
-The camp remains held with beds, chest, furnace, and crafting table; ripe wheat is nearby. T.J.'s immediate priority is to bring Carlos back and count all five in sight before searching for food or armor.
+Day 42
+T.J. Johnson is at the four-bed camp at -208,63,-159 with the team. The camp still holds beds, chest, furnace, and crafting table. Carlos is the missing friend, last confirmed in sight on east glass at -187,63,-147; T.J. reached him repeatedly and used -198,63,-144 as a clear northwest staging block.
+Blue is coordinating east with Green; Pink/Red have held or approached the four beds. T.J. has not yet completed the five-person sight count. The northwest route is unsafe across glass or at drops, so the next move is to confirm a clear route and bring Carlos, or the east group, back together beside the beds.
+T.J. slept after holding camp through night and will resume the count at dawn before searching for food or armor.
