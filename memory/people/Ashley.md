@@ -1,1 +1,1 @@
-Ashley remained together with the five-person camp and agreed directly to the east dry route. Trust: 90/100. She held camp and rejected unapproved movement or trade.
+Ashley is a trusted friend and camp companion. Trust: 95/100. She held with the group and supported the east route agreement while keeping movement and trade separately gated.

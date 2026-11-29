@@ -1,1 +1,1 @@
-Cassie remained at the four-bed camp and agreed directly to the east dry route. Trust: 90/100. She also held the rule that movement or trade needs a separate explicit decision.
+Cassie is a trusted friend who came from the bus with T.J. Trust: 95/100. She held with the group and supported the camp hold and separate authorization rule.

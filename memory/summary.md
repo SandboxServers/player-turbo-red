@@ -1,3 +1,3 @@
 # Summary
 
-Day 68 began and closed at the secured four-bed camp near -208,63,-159. T.J. held camp with Justin, Cassie, Carlos, and Ashley; health and hunger remained 20/20. Justin named the east dry route -206, -205, -204, -203, -202 to final -201, all y=63 z=-159, and all five agreed. No movement or trade occurred because no separate explicit action decision was given. A phantom appeared during the dim night, but the group remained at camp and rested safely.
+Day 69 began and ended with the camp held at -208,63,-159. T.J. was together with Justin, Cassie, Carlos, and Ashley at 20/20 health and hunger. The group agreed on an east dry route through -206, -205, -204, -203, -202 to -201, all y=63 z=-159, but no separate explicit action decision authorized movement or trade. T.J. respected that hold, kept the camp secure, and rested. No camp supplies were moved or traded.
