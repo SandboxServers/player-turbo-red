@@ -1,5 +1,5 @@
 - The four-bed camp is at -208,63,-159 and has beds, a furnace, crafting table, and chest.
-- Carlos was confirmed at -187,63,-147 and later reported with a companion at -188,63,-146, moving northwest toward camp by a clear path.
-- Justin, Cassie, Ashley, and T.J. can gather in sight at the camp beds.
-- Glass and blocked paths east of camp complicated reunions; companion-led travel through a clear route is the best approach tried so far.
+- Justin, Cassie, Ashley, and T.J. were together at or beside camp on Day 38; Carlos remained east at -187,63,-147.
+- Carlos is trying to reach camp by a clear northwest route after earlier glass and blocked paths interrupted travel.
+- Night rain and dim light made direct counting and travel less certain; dawn confirmation is the priority.
 - Armor remains 0. Substantial food and armor are still to be found.

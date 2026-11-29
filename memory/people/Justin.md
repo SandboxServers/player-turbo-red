@@ -1,1 +1,1 @@
-Justin is a trusted camp companion who held the four-bed camp and coordinated the search for Carlos. Trust 85/100.
+Justin held the four-bed camp and remained a trusted companion for the shared reunion plan. Trust 85/100.

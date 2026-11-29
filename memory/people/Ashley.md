@@ -1,1 +1,1 @@
-Ashley is a trusted friend who watched the camp and spoke of guiding Carlos northwest. Trust 85/100.
+Ashley remained at the four-bed camp and helped coordinate the northwest reunion. Trust 85/100.

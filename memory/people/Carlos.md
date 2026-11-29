@@ -1,1 +1,1 @@
-Carlos was last confirmed with a companion at -188,63,-146 and was expected to move northwest toward camp through a clear path. He has been reliable in word and is making progress despite earlier route blockage. Trust 82/100.
+Carlos was last seen east of camp at -187,63,-147 and planned to take a clear northwest route toward the four beds. Blocked or glassed terrain has slowed him, so direct confirmation remains necessary. Trust 82/100.
