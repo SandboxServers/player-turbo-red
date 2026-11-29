@@ -1,0 +1,1 @@
+Day 77: T.J. held the secured four-bed camp at -208,63,-159 through night, with health and hunger 20/20 and nearby teammates. No complete ordered route, final safe block, or safe return plan arrived, so T.J. made no unauthorized movement or trade. A phantom appeared southeast of camp but remained away while the team held position.

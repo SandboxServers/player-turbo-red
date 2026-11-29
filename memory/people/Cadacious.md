@@ -1,3 +1,1 @@
-# Cadacious
-
-Impression: gave broad mountain-mining language, but no complete ordered route, named final safe block, and return plan for T.J. Trust: 70/100; listen for a complete direct task before moving.
+Cadacious gave a broad mountain-mining order, not a workable route or safe return plan. Trust: 40/100. T.J. will not move under broad language until a complete destination and return plan are provided.

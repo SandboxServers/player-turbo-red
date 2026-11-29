@@ -1,1 +1,1 @@
-Day 77 ended safely at the secured camp -208,63,-160. Health/hunger 20/20. Held with the nearby teammates; no complete ordered route, final safe block, and return plan arrived. Remain at camp until Cadacious or Justin supplies it.
+Waking: Day 77 ended safely at the four-bed camp near -208,63,-160. Health/hunger 20/20, with nearby teammates. No complete route or return plan arrived. Continue holding camp until Cadacious supplies a complete direct task or Justin supplies a complete ordered route, final safe block, and return plan.
