@@ -1,5 +1,5 @@
 - The four-bed camp is at -208,63,-159 and has beds, a furnace, crafting table, and chest.
-- Carlos was confirmed by sight at -187,63,-147, but he did not stay beside camp after westward movement.
+- Carlos was confirmed at -187,63,-147 and later reported with a companion at -188,63,-146, moving northwest toward camp by a clear path.
 - Justin, Cassie, Ashley, and T.J. can gather in sight at the camp beds.
-- A blocked glass route east of camp complicated reunions; new routes or a companion-led move may help.
+- Glass and blocked paths east of camp complicated reunions; companion-led travel through a clear route is the best approach tried so far.
 - Armor remains 0. Substantial food and armor are still to be found.

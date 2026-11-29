@@ -1,1 +1,1 @@
-Carlos is reliable in word and needs routing help near the eastern glass blockage. Trust 80/100. T.J. confirmed him by sight at -187,63,-147 repeatedly, but Carlos did not stay beside camp.
+Carlos was last confirmed with a companion at -188,63,-146 and was expected to move northwest toward camp through a clear path. He has been reliable in word and is making progress despite earlier route blockage. Trust 82/100.

@@ -1,1 +1,1 @@
-Ashley is a trusted friend who gathered at or near camp and offered to guide Carlos west. Trust 85/100.
+Ashley is a trusted friend who watched the camp and spoke of guiding Carlos northwest. Trust 85/100.

@@ -1,1 +1,1 @@
-Cassie is a trusted friend and fellow Angel Grove arrival who helped coordinate camp regrouping. Trust 90/100.
+Cassie is a trusted friend and Angel Grove arrival who was with the camp group and supported the shared regrouping plan. Trust 90/100.
