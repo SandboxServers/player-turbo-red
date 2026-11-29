@@ -1,1 +1,1 @@
-Ashley: identified directly at -208,63,-159 as the yellow agent. She held the camp with T.J. and maintained the requirement that Carlos be physically present. Trust: 90.
+Ashley: confirmed the all-five count by direct sight beside the camp beds. Trust: 100/100.

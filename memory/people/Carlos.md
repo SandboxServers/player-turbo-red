@@ -1,1 +1,1 @@
-Carlos: identified directly at the camp as the green agent, then announced himself at -208,63,-159 beside the beds. He used the northwest grass route and arrived after a waypoint near -190,63,-150. On Day 49 he joined T.J., Justin, Cassie, and Ashley in direct sight. Trust: 95. He followed through on a safer route.
+Carlos: warm and dependable. He identified himself directly at the four-bed camp and completed the honest all-five count. Trust: 100/100.

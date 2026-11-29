@@ -1,1 +1,1 @@
-Cassie: identified directly at -208,63,-159 as the pink agent. She stayed beside the beds, guided Carlos toward the landmark, and confirmed all five once Carlos arrived. Trust: 90.
+Cassie: traveled here on the same bus as T.J. and confirmed all five together by direct sight. Trust: 100/100.
