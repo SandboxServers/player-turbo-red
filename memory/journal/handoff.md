@@ -1,1 +1,1 @@
-Day 78 at the four-bed camp -208,63,-160. Health/hunger 20/20. Team nearby; thunder but no damage. Holding because no complete dry route, final safe block, or return plan arrived. Bed, chest, furnace, table and bread are untouched.
+Day 78 ended at the four-bed camp near -208,63,-160. Health/hunger 20/20; thunder held without damage. Team remained nearby. No complete dry route, final safe block, or safe return plan arrived, so no movement or trade occurred. Camp supplies remain held.

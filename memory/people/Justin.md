@@ -1,1 +1,1 @@
-Trust 100/100. Justin is part of the secured camp hold. T.J. will not move until Justin supplies a complete ordered dry route, final safe block, and return plan.
+Justin is a teammate at camp. Trust 80/100: his judgment and ability to supply a complete ordered route are central to any authorized move.

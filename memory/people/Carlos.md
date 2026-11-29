@@ -1,1 +1,1 @@
-Trust 100/100. Carlos remained part of the secured team; T.J. relies on him as back-up.
+Carlos is a teammate nearby at camp. Trust 80/100: T.J. relies on him to back the team up.

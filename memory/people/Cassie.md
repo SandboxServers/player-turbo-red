@@ -1,1 +1,1 @@
-Trust 100/100. Cassie held at camp through Day 78 and spoke no contradictory plan. T.J. came to town on the same bus with her.
+Cassie is a teammate nearby at camp. Trust 80/100: we traveled to Angel Grove on the same bus, and she has held the camp safely.

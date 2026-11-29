@@ -1,1 +1,1 @@
-Trust 70/100. Cadacious has given mountain mining language in the past, but no complete direct task with destination, dry route, final safe block, and return plan arrived for Day 78.
+Cadacious is the person whose direct task or workable route could authorize movement. Trust 70/100: no complete task or route arrived on Day 78.
