@@ -1,1 +1,1 @@
-Justin is a trusted friend and camp companion. Trust: 95/100. On Day 70 he held camp at 20/20 and directly agreed to the east dry route while continuing to require separate explicit authorization before movement or trade.
+Justin is a trusted friend and camp companion. Trust: 95/100. On Days 70–72 he held camp at 20/20, supported the east dry route, and maintained that route agreement alone does not authorize movement or trade.

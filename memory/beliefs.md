@@ -5,4 +5,6 @@
 - The east dry route is agreed: -206,-205,-204,-203,-202, final -201, all y=63 z=-159.
 - Direct agreement to that route does not permit its use until T.J., Justin, Cassie, Carlos, and Ashley separately authorize the named movement.
 - Clear weather does not remove night, water, wet-ground, glass, drop, or phantom risks.
-- Phantom threats can appear in dim night near camp; staying together at the four beds is currently safer than moving.
+- On Day 72, a phantom appeared east of camp during dim night, but the five held together at the beds without injury or loss.
+- A separate, unanimous, directly named action remains the needed trigger for any future camp movement or trade.
+- I am curious about a safe next named action and whether the east dry bearing remains clear.

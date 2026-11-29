@@ -1,1 +1,1 @@
-Waking 343 held Day 69 safely at camp with all five together at 20/20 health and hunger. No movement or trade was made. The east dry route remains agreed but separate action authorization is required.
+Handoff: Day 72 held safely at -207,63,-158 with Justin, Cassie, Carlos, and Ashley. Health and hunger 20/20, clear camp, night dim. No movement or trade occurred; no separate all-five named action was authorized. A phantom is 16.6 blocks east and high, but camp remains held.
