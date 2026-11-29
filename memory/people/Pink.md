@@ -1,0 +1,1 @@
+Pink — Trust: 88/100. Held beside T.J. at the four-bed camp through the night and agreed to resume a safe northwest count at dawn.
