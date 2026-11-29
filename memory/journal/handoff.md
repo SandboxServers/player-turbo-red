@@ -1,1 +1,1 @@
-Held at -208,63,-159 through Day 61. All five remained together at 20/20 health and hunger. No movement or trade; Justin still needs to name a complete dry grass/dirt route and all five must agree directly.
+Held safely at the four-bed camp at -208,63,-159 through clear dawn and into Day 63. All five remain together; health and hunger 20/20. No movement or trade: Justin has not named every dry grass/dirt step of one complete route, and all five have not agreed directly. Sleep attempts at night were blocked; chest and four beds remain in place.
