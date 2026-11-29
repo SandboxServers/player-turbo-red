@@ -1,1 +1,1 @@
-Day 57 holds at -208,63,-159 with all five together and 20/20 health and hunger. East glass and west y62 water remain rejected. No east, west, southeast, or supply move until Justin names every dry grass/dirt step and all five agree directly.
+Held at -208,63,-159 through Day 58 night with T.J., Justin, Cassie, Carlos, and Ashley. 20/20 health and hunger. No east, west, southeast, or supply move until Justin names every dry grass/dirt step and all five agree directly.
