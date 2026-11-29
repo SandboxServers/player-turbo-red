@@ -1,1 +1,1 @@
-Cassie/Pink held beside the four beds and repeatedly insisted on direct sight for the count. Trust: 90/100. She kept camp and count discipline.
+Cassie held at the camp with me and is visible in reach beside the four beds. Trust: 100. She reinforced the safe northwest route and did not count five while Carlos was missing.

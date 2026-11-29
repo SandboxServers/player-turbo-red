@@ -1,1 +1,1 @@
-Justin/Blue stayed in the regroup effort and led or followed safely between -198,63,-155 and the four-bed camp. Trust: 85/100. He explicitly respected clear ground and deferred the final count until Carlos arrived.
+Justin held at the camp with me and is visible in reach beside the four beds. Trust: 100. He was part of the reliable four-person ground count.

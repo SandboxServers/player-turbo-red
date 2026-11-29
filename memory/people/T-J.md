@@ -1,0 +1,1 @@
+My own name is Theodore Jay “T.J.” Johnson. I am a baseball player from Angel Grove with no special powers beyond my arm, legs, nerve, and friends. I protect teammates quickly and lead by listening before choosing.

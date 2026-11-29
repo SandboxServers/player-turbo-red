@@ -1,1 +1,1 @@
-Day 45: T.J., Justin, Cassie, and Ashley held the four-bed camp at -208,63,-159 on clear grass. Carlos remained northwest/at the glass route and was not in direct sight. Count remains four confirmed, five unconfirmed. No food or armor search; health/hunger steady.
+Dawn holding at -208,63,-159 with T.J., Cassie, Justin, and Ashley in direct sight; the four-bed camp and supplies remain held. Carlos is at the glass route southeast and has not safely reunited with the group. Keep the all-five count ahead of food and armor; do not claim five until he is directly seen at camp.

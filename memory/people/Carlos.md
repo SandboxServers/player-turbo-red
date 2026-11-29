@@ -1,1 +1,1 @@
-Carlos/Green remained on glass near -187,63,-147 and reported blocked northwest routes. Trust: 75/100. He stayed alive and health/hunger steady, but the five-person count did not finish.
+Carlos is my reliable teammate and the missing member of the direct-sight camp count. Trust: 90. He was blocked by glass and drops near -187,63,-147 and has tried to replace glass with dirt, but I could not keep him safely on the northwest route.

@@ -1,1 +1,1 @@
-Ashley/Yellow traveled to and held clear routes around -198,63,-155 and the camp. Trust: 82/100. She also refused an unsafe claim of five and kept the count discipline.
+Ashley held at the camp with me and is visible in reach beside the four beds. Trust: 100. She remained on clear ground and is part of the confirmed four-person count.
