@@ -1,1 +1,1 @@
-Day 39 handoff: Carlos did not remain beside me on the northwest return. The camp has the other teammates in sight, but Carlos is absent. Next dawn: count all five at -208,63,-159 or retrieve Carlos at -187,63,-147 and keep him in sight.
+Day 40 handoff: Justin, Cassie, Ashley, and T.J. are beside the four-bed camp at -208,63,-159. Carlos is east at -187,63,-147 on glass and not in sight. Next dawn: keep a clear northwest route, retrieve Carlos or meet him east, keep him in sight, and finish the five-person count beside the beds.

@@ -1,4 +1,1 @@
-- Carlos can be reached east of camp, but he does not reliably remain beside a returning guide on the northwest route.
-- The route is easier to test in one clear leg; glass and blocked ground can separate the team.
-- The four-bed camp is secure enough to hold with beds, chest, furnace, table, seeds, wheat, wooden tools, sticks, and planks.
-- We still need a visual count of all five before the count can be considered complete.
+The camp is secure at -208,63,-159 with four beds, a chest, a furnace, and a crafting table. Carlos was east at -187,63,-147 on glass and repeatedly separated from the camp count. Glass and uncertain routes make a direct northwest return difficult; the team should use clear ground and stay in sight.

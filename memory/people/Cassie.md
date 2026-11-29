@@ -1,1 +1,1 @@
-Cassie supported the camp hold and helped coordinate northwest travel. She was visible beside the four beds on Day 39. Trust 90/100.
+Trust: 85/100. Cassie held beside the beds and helped coordinate the return route.

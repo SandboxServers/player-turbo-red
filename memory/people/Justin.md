@@ -1,1 +1,1 @@
-Justin held the camp and remained cooperative in the reunion plan. Trust 85/100. He was visible beside the four beds on Day 39.
+Trust: 85/100. Justin held beside the beds and coordinated the camp-side count.

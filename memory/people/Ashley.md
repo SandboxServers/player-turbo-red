@@ -1,1 +1,1 @@
-Ashley held with the group at camp and helped watch for Carlos. She was visible beside the four beds on Day 39. Trust 85/100.
+Trust: 85/100. Ashley stayed with the camp team and worked the east-side route toward Carlos.

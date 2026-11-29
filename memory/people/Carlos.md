@@ -1,1 +1,1 @@
-Carlos: teammate I can reach east of camp and rely on as backup. Trust 85/100. He stayed east and did not remain beside me during one northwest return, so I will keep him in sight and stop at blocked ground.
+Trust: 85/100. Carlos remained east of camp on glass and did not complete the return beside T.J.; the team will try again on clear ground at dawn.
