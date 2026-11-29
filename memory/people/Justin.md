@@ -1,1 +1,1 @@
-Justin Stewart is a twelve-year-old friend in the blue role. Trust: 100/100. He was 19 blocks southeast of camp, holding dirt, and had answered that he was brave and eager to help. His safety is T.J.'s first priority.
+Justin Stewart is the youngest friend and T.J.'s first safety priority. Trust: 95/100. T.J. confirmed Justin at -192,63,-149 on Day 36 and kept working to bring him back toward the camp beds.

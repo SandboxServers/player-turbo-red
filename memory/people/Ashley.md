@@ -1,1 +1,1 @@
-Ashley Hammond is a yellow neighbor and camp companion. Trust: 85/100. She stayed by the four beds, named T.J., Justin, and Cassie, and kept asking about Carlos's safety. She is attentive and cooperative.
+Ashley was confirmed near the four-bed camp on Day 36 and helped coordinate the regroup. Trust: 90/100. T.J. wants her, Cassie, Justin, and Carlos kept safe together.

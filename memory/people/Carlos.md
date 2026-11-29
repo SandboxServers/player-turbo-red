@@ -1,0 +1,1 @@
+Carlos Vallerte was confirmed at -187,63,-147 on Day 36. Trust: 90/100. He is safe and a key friend T.J. wants to keep together with Justin and Ashley.

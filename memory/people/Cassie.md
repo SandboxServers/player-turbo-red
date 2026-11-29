@@ -1,0 +1,1 @@
+Cassie was near the bed camp on Day 36 and spoke from the camp area. Trust: 90/100. T.J. regards her as safe and wants to keep her together with the group.
