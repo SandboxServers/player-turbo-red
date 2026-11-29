@@ -1,1 +1,1 @@
-Impression: Carlos backs the camp hold and refuses a wet or unconfirmed move. Trust: 100/100. Reason: direct confirmation and steady support for the all-five plan.
+Impression: Carlos backed the camp hold and refused a wet or unconfirmed move. Trust: 100/100. Reason: direct confirmation and steady support for the all-five plan.

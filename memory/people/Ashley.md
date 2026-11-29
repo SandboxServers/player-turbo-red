@@ -1,1 +1,1 @@
-Impression: Ashley held with the group at the four beds and supported a joint clear-ground choice. Trust: 100/100. Reason: direct presence and explicit names/confirmation.
+Impression: Ashley held with the group at the four beds and supported a joint clear-ground choice. Trust: 100/100. Reason: direct presence and explicit names and confirmation.

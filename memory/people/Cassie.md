@@ -1,1 +1,1 @@
-Impression: Cassie confirms all five together and favors holding clear bed ground until a shared route is chosen. Trust: 100/100. Reason: direct confirmation and consistent camp safety.
+Impression: Cassie confirmed all five together and favored holding clear bed ground until a shared route was chosen. Trust: 100/100. Reason: direct confirmation and consistent camp safety.

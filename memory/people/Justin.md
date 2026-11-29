@@ -1,1 +1,1 @@
-Impression: Justin holds with the five at the four-bed camp and supports waiting for daylight and a clear dry route. Trust: 100/100. Reason: direct, steady camp presence and explicit caution.
+Impression: Justin held directly with the five at the four-bed camp and supported waiting for daylight and a clear dry route. Trust: 100/100. Reason: direct, steady camp presence and explicit caution.
