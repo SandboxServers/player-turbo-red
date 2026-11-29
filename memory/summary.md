@@ -1,5 +1,5 @@
 # Summary
 
-Day 75 was held safely at the secured four-bed camp near -207,63,-158. T.J., Justin, Cassie, Carlos, and Ashley remained together at 20/20 health and hunger through clear daylight and night, with no movement or trade.
+Day 76 began at the secured four-bed camp near -208,63,-160. T.J., Justin, Cassie, Carlos, and Ashley remained in or near camp, with health and hunger at 20/20. No movement or trade occurred.
 
-T.J. checked camp conditions and saw the beds, crafting table, furnace, chest, nearby water and the others in reach. Cadacious remains the team leader and direct orders supersede unanimous-vote procedures; T.J. leads the five in the field.
+Clear daylight gave way to thunder and dusk. Cadacious invited Rangers to mine a nearby mountain and directly ordered Carlos to mine it. T.J. heard the invitation but stayed at camp because no complete route or final safe block was named and the weather was unsafe for travel. The team camp remains the safe default until a clear direct task or safe route is given.

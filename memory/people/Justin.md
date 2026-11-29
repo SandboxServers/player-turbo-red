@@ -1,1 +1,1 @@
-Justin is a trusted friend and camp companion. Trust: 95/100. He held the camp on Day 73 and Day 74 with no movement or trade until a separate proposal receives direct agreement from all five.
+Justin is a trusted friend and camp companion. Trust: 95/100. He held the camp on Day 73 and Day 74 with no movement or trade.

@@ -1,1 +1,1 @@
-Cadacious is our team leader and mentor, like Zordon. Trust 100/100. Cadacious asked us to mine the mountain at -241, 80, -109 for materials. Do what Cadacious asks.
+Cadacious is our team leader and mentor, like Zordon. Trust 100/100. Cadacious asked us to mine a mountain on Day 76 and directly ordered Carlos to mine it. Cadacious's word is enough for a clear direct order; T.J. stayed at camp because the invitation lacked a route and safe block, and the weather was thunder at dusk.

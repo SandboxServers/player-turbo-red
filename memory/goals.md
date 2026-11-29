@@ -6,4 +6,4 @@
 4. Learn and share safer routes around rain, water, wet ground, glass, drops, phantoms, and night threats.
 5. Consider baseball only after safe movement and a clear direct authorization.
 
-Next: hold camp and wait for a direct named action or team task; otherwise rest safely and learn what the day reveals.
+Next: hold camp until Cadacious gives T.J. a clear direct task or supplies a complete route and final safe block. Otherwise rest safely and learn what the day reveals.
