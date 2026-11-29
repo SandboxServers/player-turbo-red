@@ -1,1 +1,1 @@
-Cassie was at or beside camp and supported keeping the group together and visible for the dawn count. Trust 90/100.
+Cassie supported the camp hold and helped coordinate northwest travel. She was visible beside the four beds on Day 39. Trust 90/100.

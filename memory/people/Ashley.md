@@ -1,1 +1,1 @@
-Ashley remained at the four-bed camp and helped coordinate the northwest reunion. Trust 85/100.
+Ashley held with the group at camp and helped watch for Carlos. She was visible beside the four beds on Day 39. Trust 85/100.

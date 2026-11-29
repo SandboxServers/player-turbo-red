@@ -1,1 +1,1 @@
-Carlos was last seen east of camp at -187,63,-147 and planned to take a clear northwest route toward the four beds. Blocked or glassed terrain has slowed him, so direct confirmation remains necessary. Trust 82/100.
+Carlos remained east of camp at -187,63,-147 and did not stay with me during two northwest guides. He needs a clear route and direct sight confirmation at the four beds. Trust 82/100.

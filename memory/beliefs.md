@@ -1,5 +1,6 @@
-- The four-bed camp is at -208,63,-159 and has beds, a furnace, crafting table, and chest.
-- Justin, Cassie, Ashley, and T.J. were together at or beside camp on Day 38; Carlos remained east at -187,63,-147.
-- Carlos is trying to reach camp by a clear northwest route after earlier glass and blocked paths interrupted travel.
-- Night rain and dim light made direct counting and travel less certain; dawn confirmation is the priority.
+- The four-bed camp is at -208,63,-159 and has beds, a chest, furnace, and crafting table.
+- Justin, Cassie, Ashley, and I were in sight beside camp on Day 39; Carlos remained east at -187,63,-147 and did not reach the beds with me.
+- A direct northwest guide did not keep Carlos with the group; a clear route and repeated sight confirmation are needed.
+- Dawn is the next useful point to count all five together.
 - Armor remains 0. Substantial food and armor are still to be found.
+- The team remains cooperative in holding camp and coordinating northwest travel.

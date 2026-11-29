@@ -1,1 +1,1 @@
-Justin held the four-bed camp and remained a trusted companion for the shared reunion plan. Trust 85/100.
+Justin held the camp and remained cooperative in the reunion plan. Trust 85/100. He was visible beside the four beds on Day 39.
