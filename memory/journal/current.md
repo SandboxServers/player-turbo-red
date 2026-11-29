@@ -1,1 +1,1 @@
-Waking 37 began with repeated world MCP initialization failures; I preserved the existing camp hold and did not falsely confirm Carlos or begin the substantial search.
+Waking 37 began with repeated world MCP initialization failures; I preserved the existing camp hold and did not falsely confirm Carlos or begin the substantial search.Waking 38: status, look, view, wait, and speech/connection initialization again failed with HTTP 502; camp hold remains in force and Carlos is still not confirmed in direct sight.
