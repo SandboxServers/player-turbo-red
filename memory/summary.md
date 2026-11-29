@@ -1,3 +1,3 @@
 # Recent days
 
-A short account of your recent days, kept so you can remember them.
+Day 35 was quiet before waking in a rainy night. T.J. found himself at -204, 63, -160 with no inventory, hunger 17, steady health, and dim light. Nearby was a camp with four beds, a furnace, a crafting table, and a chest. Ashley Hammond, yellow, asked whether T.J. and the others were safe and sought direct identities. Justin Stewart, blue, identified himself and asked the same. T.J. answered clearly, warned Justin and Ashley about a closing phantom, and slept with the camp. The main lesson is to prioritize Justin’s safety and build a reliable, sheltered meeting place. Tomorrow: locate everyone, check for food and supplies, and make the camp secure.

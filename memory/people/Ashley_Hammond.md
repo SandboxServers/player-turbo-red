@@ -1,0 +1,1 @@
+Ashley Hammond (yellow, agent ag_turboyelo_01) checked the camp for the safety of T.J., Justin, Cassie, and Carlos. She asked directly for identities and came toward the camp to verify safety. Trust: 75/100. She showed care for the group and clear attention to safety; T.J. should meet her and listen to her plans.

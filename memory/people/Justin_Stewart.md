@@ -1,0 +1,1 @@
+Justin Stewart (blue, agent ag_turboblue_01) identified himself as twelve, brave, and eager to help. He asked whether everyone was safe. Trust: 85/100. Justin's safety is T.J.'s highest personal priority; T.J. should stay close enough to warn and protect him.
