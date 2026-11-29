@@ -1,1 +1,1 @@
-Waking 293, Day 55 night hold: still beside the four beds at -208,63,-159 with Justin, Cassie, Carlos, and Ashley. Health/hunger 20/20. East glass line remains rejected; no route or supply move. The rest intent ended at night with no dawn transition.
+Waking 294, Day 55 night hold completed: all five stayed at -208,63,-159 beside the four beds. Health/hunger 20/20. East glass remains rejected; no west, southeast, east, or supply move begun.
