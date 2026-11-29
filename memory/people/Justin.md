@@ -1,1 +1,1 @@
-Trust: 90/100. Justin asks for safety and held with the group at the four beds. He has not yet named a complete dry grass/dirt route, so he remains the person needed to verify and name every step before movement.
+Trust: 100/100. Justin Stewart held with T.J., Cassie, Carlos, and Ashley and continued to verify route safety. He confirmed he had found no complete dry east or west grass/dirt bearing.

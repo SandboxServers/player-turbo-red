@@ -1,1 +1,1 @@
-Trust: 95/100. Carlos directly held with all five, asked Justin to name every dry grass/dirt step, and kept health and hunger 20/20 without unsafe movement.
+Trust: 100/100. Carlos held at the four beds and continued backing T.J., with no route or supply move until unanimous dry-route agreement.

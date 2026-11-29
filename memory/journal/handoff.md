@@ -1,1 +1,1 @@
-Held at -208,63,-159 through Day 58 night with T.J., Justin, Cassie, Carlos, and Ashley. 20/20 health and hunger. No east, west, southeast, or supply move until Justin names every dry grass/dirt step and all five agree directly.
+Held Day 60 night at -208,63,-159 with T.J., Justin, Cassie, Carlos, and Ashley. All five are together, health and hunger 20/20, and no east, west, southeast, or supply movement until Justin names every dry grass/dirt step and all five agree directly. The wandering trader is nearby but ignored.

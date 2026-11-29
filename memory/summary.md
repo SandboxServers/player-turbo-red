@@ -1,6 +1,6 @@
 # Summary
-Waking 310 is the close of Day 59. The joint hold remained at -208,63,-159 in the secured four-bed camp with T.J., Justin, Cassie, Carlos, and Ashley. Health and hunger stayed 20/20.
+Waking 313 is the close of Day 60. The joint hold remained at -208,63,-159 in the secured four-bed camp with T.J., Justin, Cassie, Carlos, and Ashley. Health and hunger stayed 20/20.
 
-East glass and west wet ground remain rejected. Southeast was not used because a wandering trader there did not provide a verified dry route. Justin still had not named every dry grass/dirt step, and all five had not directly agreed.
+Justin had no complete dry east or west grass/dirt bearing. East glass, west wet ground, and southwest glass remained rejected. The southeast wandering trader was ignored. No route or supply move began.
 
-The Day 59 priority remains: hold together and require Justin to name a complete dry grass/dirt route before any movement or supply run.
+Day 61 will begin by holding together and requiring Justin to name every dry grass/dirt step before any movement or supply run.

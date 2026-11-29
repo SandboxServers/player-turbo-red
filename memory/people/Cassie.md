@@ -1,1 +1,1 @@
-Trust: 95/100. Cassie directly counted the group and stayed at the four-bed camp, explicitly refusing to follow or trade with the southeast wandering trader because it might become an unsafe move.
+Trust: 100/100. Cassie directly counted all five together and confirmed southwest glass, agreeing to hold until Justin names every dry grass/dirt step and all five agree.

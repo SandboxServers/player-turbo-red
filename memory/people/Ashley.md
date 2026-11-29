@@ -1,1 +1,1 @@
-Trust: 95/100. Ashley held with all five at the camp and repeated the rule against movement or supply runs until Justin names a complete dry route and all five agree directly.
+Trust: 100/100. Ashley held at the four-bed camp, directly counted all five, and agreed to make no move until the route and unanimous agreement requirements were met.
