@@ -1,1 +1,1 @@
-Impression: Ashley held with the group at the four beds and supported a joint clear-ground choice. Trust: 100/100. Reason: direct presence and explicit names and confirmation.
+Impression: Ashley confirmed all five by name, required the whole group and dry ground for any east move, and returned to the camp. Trust: 100/100. Reason: direct confirmation and consistent caution.

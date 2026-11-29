@@ -1,1 +1,1 @@
-Impression: Justin held directly with the five at the four-bed camp and supported waiting for daylight and a clear dry route. Trust: 100/100. Reason: direct, steady camp presence and explicit caution.
+Impression: Justin directly confirmed all five at the four-bed camp, surveyed clear dry east ground to x=-203, y=62, and then called for the group to regroup rather than continue alone. Trust: 100/100. Reason: explicit safety caution and consistent all-five camp leadership.

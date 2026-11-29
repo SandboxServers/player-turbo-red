@@ -1,1 +1,1 @@
-Impression: Carlos backed the camp hold and refused a wet or unconfirmed move. Trust: 100/100. Reason: direct confirmation and steady support for the all-five plan.
+Impression: Carlos confirmed the four-bed camp hold, agreed to east only as a whole group on clear dry ground, and returned with the reunited five. Trust: 100/100. Reason: direct confirmation and reliable all-five caution.

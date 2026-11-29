@@ -1,1 +1,1 @@
-Day 52 ended at the four-bed camp. All five were held together, direct, and safe through dusk. Keep the chest secure, await daylight, and allow no westward move without an agreed clear dry route.
+Day 53: all five reunited at -208,63,-159 beside the four beds. Health/hunger steady. Hold camp; no east or west move until Justin verifies the full dry route and all five agree.
