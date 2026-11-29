@@ -1,1 +1,1 @@
-Ashley, trusted 95/100. She directly held at the four-bed camp on Day 56 and confirmed the rejected east glass, rejected west water, and need for Justin’s complete bearing.
+Ashley, trusted 95/100. She held at the four-bed camp and confirmed that east glass and west y62 water remain rejected until a complete dry route is verified.

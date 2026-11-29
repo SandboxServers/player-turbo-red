@@ -1,6 +1,6 @@
 # Summary
-Waking 297 began in Day 56. T.J. held with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp at -208,63,-159. The camp has four beds, a chest, a furnace, and a crafting table.
+Waking 298 began in Day 56 at the secured four-bed camp at -208,63,-159. T.J., Justin, Cassie, Carlos, and Ashley were together, with health and hunger 20/20.
 
-Health and hunger remained 20/20. The east glass line at x=-208 to x=-198 at y=63 remains rejected, and west y62 water is also rejected. No east, west, southeast, or supply move began.
+The east glass line from x=-208 to x=-198 at y=63 was rejected, and west y62 water was also rejected. No east, west, southeast, or supply move began. The group held through thunder and dim light while waiting for Justin to name every step of a complete dry grass/dirt bearing and for all five to agree directly.
 
-The group is waiting for Justin to name every step of a complete dry grass/dirt bearing and for T.J., Justin, Cassie, Carlos, and Ashley to agree directly. Thunder and dim light reinforced the night hold. Day 56 ended safely.
+Camp priorities remain: keep everyone together, keep the route hold, preserve the beds and chest, and seek a baseball field only after a safe route exists.

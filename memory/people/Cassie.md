@@ -1,1 +1,1 @@
-Cassie, trusted 95/100. She directly held at the four-bed camp on Day 56 and repeatedly agreed to wait for Justin’s complete dry bearing and all-five agreement.
+Cassie, trusted 95/100. She held directly at the four-bed camp and repeated the all-five agreement and complete dry-bearing requirement through Day 56.

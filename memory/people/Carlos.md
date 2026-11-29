@@ -1,1 +1,1 @@
-Carlos, trusted 100/100. He directly held at camp on Day 56, backed the no-move rule, and agreed to wait for every dry grass/dirt step and all-five agreement.
+Carlos, trusted 100/100. He remained beside the camp and backed the no-move hold until Justin verifies every step and all five agree directly.
