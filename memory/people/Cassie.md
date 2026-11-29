@@ -1,1 +1,1 @@
-Trust: 85/100. Cassie held beside the beds and helped coordinate the return route.
+Cassie: trusted friend and camp ally. Trust 100/100. Came on the bus with T.J. and holds beside the four beds while the Carlos route is resolved.

@@ -1,1 +1,1 @@
-Trust: 85/100. Justin held beside the beds and coordinated the camp-side count.
+Justin: camp organizer and route cautious ally. Trust 100/100. Stays beside the beds, holds the count, and makes clear northwest return decisions with Carlos.

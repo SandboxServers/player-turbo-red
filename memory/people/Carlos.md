@@ -1,1 +1,1 @@
-Trust: 85/100. Carlos remained east of camp on glass and did not complete the return beside T.J.; the team will try again on clear ground at dawn.
+Carlos: trusted second beside T.J. and east-side ally. Trust 100/100. He is at -187,63,-147 on glass and must be brought northwest with T.J. in sight, stopping if glass blocks.
