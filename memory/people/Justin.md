@@ -1,1 +1,1 @@
-Justin, trusted 90/100. He remained with all five at the camp through Day 56 and was the designated verifier, but did not name a complete dry grass/dirt bearing or finish west confirmation.
+Justin is one of the five at the camp. He is responsible for verifying complete dry grass/dirt bearings. Trust: 90/100. At dawn he is to name every step before movement.

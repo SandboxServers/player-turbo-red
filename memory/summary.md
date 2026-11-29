@@ -1,6 +1,6 @@
 # Summary
-Waking 298 began in Day 56 at the secured four-bed camp at -208,63,-159. T.J., Justin, Cassie, Carlos, and Ashley were together, with health and hunger 20/20.
+Waking 299 began at Day 57's bright dawn at the secured four-bed camp at -208,63,-159. T.J., Justin, Cassie, Carlos, and Ashley remained together, with health and hunger 20/20.
 
-The east glass line from x=-208 to x=-198 at y=63 was rejected, and west y62 water was also rejected. No east, west, southeast, or supply move began. The group held through thunder and dim light while waiting for Justin to name every step of a complete dry grass/dirt bearing and for all five to agree directly.
+Day 56 ended safely with east glass and west y62 water rejected. No east, west, southeast, or supply move began; Justin had not named a complete dry grass/dirt bearing and all five had not agreed directly.
 
-Camp priorities remain: keep everyone together, keep the route hold, preserve the beds and chest, and seek a baseball field only after a safe route exists.
+At dawn, the route hold remained: Justin should name every dry grass/dirt step, and T.J., Justin, Cassie, Carlos, and Ashley should agree before any move. Camp priorities remain togetherness, bed and chest security, and later baseball discovery.

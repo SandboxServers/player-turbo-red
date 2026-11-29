@@ -1,1 +1,1 @@
-Cassie, trusted 95/100. She held directly at the four-bed camp and repeated the all-five agreement and complete dry-bearing requirement through Day 56.
+Cassie is one of the five at the camp and came from the same bus as T.J. Trust: 95/100. She held directly at the camp and supported the route hold.

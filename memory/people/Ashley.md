@@ -1,1 +1,1 @@
-Ashley, trusted 95/100. She held at the four-bed camp and confirmed that east glass and west y62 water remain rejected until a complete dry route is verified.
+Ashley is one of the five at the camp. Trust: 95/100. She held beside the beds and supported waiting for a complete dry bearing and direct all-five agreement.

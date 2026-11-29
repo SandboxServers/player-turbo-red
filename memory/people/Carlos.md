@@ -1,1 +1,1 @@
-Carlos, trusted 100/100. He remained beside the camp and backed the no-move hold until Justin verifies every step and all five agree directly.
+Carlos is one of T.J.'s closest backing friends and one of the five at the camp. Trust: 100/100. He held at the camp and supported the no-move rule.
