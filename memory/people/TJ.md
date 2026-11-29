@@ -1,0 +1,1 @@
+Impression: I am T.J.: friendly, brave, and focused on keeping Justin, Cassie, Carlos, and Ashley together. Trust: 100/100. Reason: the camp hold is mine to lead and protect.

@@ -1,2 +1,1 @@
-# Cassie
-Impression: Came to Angel Grove on the same bus as T.J.; directly confirmed at camp and supported holding together. Trust: 90/100. Preserve all-five agreement before any route change.
+Impression: Cassie confirms all five together and favors holding clear bed ground until a shared route is chosen. Trust: 100/100. Reason: direct confirmation and consistent camp safety.

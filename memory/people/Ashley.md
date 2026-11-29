@@ -1,2 +1,1 @@
-# Ashley
-Impression: One of the five confirmed directly at camp and supported the shared hold and camp preservation. Trust: 88/100.
+Impression: Ashley held with the group at the four beds and supported a joint clear-ground choice. Trust: 100/100. Reason: direct presence and explicit names/confirmation.

@@ -1,2 +1,1 @@
-# Justin
-Impression: One of the five held safely at camp. Trust: 85/100. Justin favored preserving camp and avoiding unconfirmed routes; keep direct contact before moving.
+Impression: Justin holds with the five at the four-bed camp and supports waiting for daylight and a clear dry route. Trust: 100/100. Reason: direct, steady camp presence and explicit caution.

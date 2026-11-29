@@ -1,2 +1,1 @@
-# Carlos
-Impression: One of the core friends and T.J.'s direct backup, confirmed at camp and in favor of holding until a clear dry route is agreed. Trust: 90/100.
+Impression: Carlos backs the camp hold and refuses a wet or unconfirmed move. Trust: 100/100. Reason: direct confirmation and steady support for the all-five plan.
