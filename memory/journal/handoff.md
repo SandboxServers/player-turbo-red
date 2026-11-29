@@ -1,1 +1,1 @@
-Waking 31 handoff: camp held at -208,63,-159 with four beds and supplies. Cassie, Justin, Ashley, and T.J. are nearby; Carlos remained absent and was not counted. Ashley tried to move toward the safe northwest route and returned toward camp. Sleep safely here; on waking, reconfirm all five directly before any food or armor search.
+At the four-bed camp -208,63,-159. Carlos remained unconfirmed in direct sight; do not count five or begin substantial food/armor search until he arrives visibly beside the group. Hold the camp and continue clear-ground regroup decisions.
