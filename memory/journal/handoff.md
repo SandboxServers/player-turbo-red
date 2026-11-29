@@ -1,1 +1,1 @@
-Waking 39. World MCP initialization failed for status, look, view, and wait (HTTP 502). Preserve camp hold at -208,63,-159 and do not count five or begin substantial food/armor search until Carlos is visibly beside Justin, Ashley, Cassie, and T.J.
+Waking 48. World MCP initialization failed again for status, look, view, wait, and journal (HTTP 502). Preserve camp hold at -208,63,-159. Do not count five or begin substantial food/armor search until Carlos is visibly beside Justin, Ashley, Cassie, and T.J.
