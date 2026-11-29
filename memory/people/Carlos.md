@@ -1,1 +1,1 @@
-Trust 100/100. Carlos is the east-side person T.J. has relied on for backing up decisions. Green/Carlos remained off the glass edge and west drop; T.J. will only confirm Carlos in the final count by direct sight on clear ground.
+Carlos/Green remained on glass near -187,63,-147 and reported blocked northwest routes. Trust: 75/100. He stayed alive and health/hunger steady, but the five-person count did not finish.

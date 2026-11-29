@@ -1,1 +1,1 @@
-Cassie — Trust: 88/100. A close camp ally who came on the same bus with T.J. and helped hold or guide the clear northwest route.
+Cassie/Pink held beside the four beds and repeatedly insisted on direct sight for the count. Trust: 90/100. She kept camp and count discipline.

@@ -1,1 +1,1 @@
-Justin — Trust: 88/100. A close camp ally who held and navigated beside the beds and tried east and northwest approaches to help bring Carlos back.
+Justin/Blue stayed in the regroup effort and led or followed safely between -198,63,-155 and the four-bed camp. Trust: 85/100. He explicitly respected clear ground and deferred the final count until Carlos arrived.

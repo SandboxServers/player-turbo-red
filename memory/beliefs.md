@@ -1,3 +1,1 @@
-- A clear northwest line exists toward -198,63,-155, but glass and water remain hazardous and the west drop is not safe.
-- The five-person count requires all five to be in direct sight on clear ground at -208,63,-159.
-- Green/Carlos remained east on glass and would not move northwest without a teammate; no count was confirmed today.
+Four beds at -208,63,-159 remain a secure shared camp point. Carlos/Green remained east on glass near -187,63,-147; glass and west drops repeatedly blocked or delayed the northwest regroup. Clear waypoints were -198,63,-155 and -208,63,-159. Direct sight of all five is required before any count is called complete. Food and armor must wait until that count succeeds.

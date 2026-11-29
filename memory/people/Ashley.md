@@ -1,1 +1,1 @@
-Ashley — Trust: 86/100. A trusted friend who held with the camp group and can help confirm the five-person count.
+Ashley/Yellow traveled to and held clear routes around -198,63,-155 and the camp. Trust: 82/100. She also refused an unsafe claim of five and kept the count discipline.
