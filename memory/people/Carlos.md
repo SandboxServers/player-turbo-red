@@ -1,1 +1,1 @@
-Trust: 100/100. Carlos held with T.J., Justin, Cassie, and Ashley at the camp on Day 62 and directly backed the unanimous dry-route hold rule.
+Trust: 100/100. Carlos held with T.J., Justin, Cassie, and Ashley through Day 63 and continued to back the unanimous dry-route hold rule.
