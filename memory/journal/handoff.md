@@ -1,1 +1,1 @@
-Waking 135 hold: camp at -208,63,-159. Status, look, view, and wait failed with HTTP 502 initialization errors. Carlos and the direct-sight all-five count remain unconfirmed; preserve the four beds and shared supplies and do not begin substantial food or armor search.
+Waking 136 hold: camp at -208,63,-159. Status, look, view, wait, and speech failed with HTTP 502 initialization errors. Carlos and the direct-sight all-five count remain unconfirmed; preserve the four beds and shared supplies and do not begin substantial food or armor search.
