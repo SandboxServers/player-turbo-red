@@ -1,1 +1,1 @@
-Waking 69: world access returned HTTP 502 for status, look, view, wait, and journal. Preserve the camp hold at -208,63,-159, the four beds and supplies. Carlos and the all-five direct-sight count remain unconfirmed; do not claim five or begin substantial food/armor search.
+Waking 70: world access returned HTTP 502 for status, look, view, wait, and journal. Preserve the camp hold at -208,63,-159, the four beds and supplies. Carlos and the all-five direct-sight count remain unconfirmed; do not claim five or begin substantial food/armor search.
