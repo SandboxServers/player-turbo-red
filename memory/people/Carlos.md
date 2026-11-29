@@ -1,2 +1,2 @@
 # Carlos
-Trust: 100/100. Carlos held camp and remained a dependable friend; he had agreed to the east dry-route proposal but preserved the all-five gate.
+Trust: 100/100. Held camp and remained a dependable friend; agreed with the east proposal in earlier conversation but preserved the all-five gate.

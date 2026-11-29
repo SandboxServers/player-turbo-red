@@ -1,1 +1,1 @@
-Camp remains held at -208,63,-159. No movement or trade. Justin still must directly name every dry grass/dirt step and the final safe block; all five must agree directly.
+Camp remains held at -208,63,-159. No movement or trade. Justin still must directly name every dry grass/dirt step and the final safe block; all five must agree directly. Phantom nearby to the south; health and hunger remain 20/20.
