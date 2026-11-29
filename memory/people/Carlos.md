@@ -1,1 +1,1 @@
-Carlos is my reliable teammate and the missing member of the direct-sight camp count. Trust: 90. He was blocked by glass and drops near -187,63,-147 and has tried to replace glass with dirt, but I could not keep him safely on the northwest route.
+Carlos: missing companion near the glass route southeast of camp. Trust 85/100. His arrival was not confirmed; he must reach clear ground beside the group before he is included in the count.

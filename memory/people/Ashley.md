@@ -1,1 +1,1 @@
-Ashley held at the camp with me and is visible in reach beside the four beds. Trust: 100. She remained on clear ground and is part of the confirmed four-person count.
+Ashley: camp companion and organizer of the regroup attempt. Trust 90/100. She moved to a clear northwest waypoint and returned toward the beds when Carlos failed to arrive.

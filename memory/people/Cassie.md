@@ -1,1 +1,1 @@
-Cassie held at the camp with me and is visible in reach beside the four beds. Trust: 100. She reinforced the safe northwest route and did not count five while Carlos was missing.
+Cassie: close friend and fellow camp holder. Trust 90/100. She remained at or near the beds and insisted that Carlos be seen directly before the count became five.

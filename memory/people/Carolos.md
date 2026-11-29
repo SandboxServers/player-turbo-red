@@ -1,0 +1,1 @@
+Carlos: missing companion near the glass route southeast of camp. Trust 85/100. His arrival was not confirmed; he must reach clear ground beside the group before he is included in the count.

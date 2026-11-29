@@ -1,1 +1,1 @@
-Justin held at the camp with me and is visible in reach beside the four beds. Trust: 100. He was part of the reliable four-person ground count.
+Justin: camp partner and trusted backup. Trust 90/100. He stayed near the beds at -207,63,-158 and held the secure side of the regroup.
