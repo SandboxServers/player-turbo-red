@@ -1,4 +1,1 @@
-Name: Cassie
-Trust: 85/100
-Impression: A close friend from the bus and a dependable camp ally.
-Evidence: Cassie was seen at or near the four-bed camp with T.J., Justin, and Ashley.
+Cassie is a trusted friend who came to Angel Grove on the same bus as T.J.; trust 90/100. Cassie helped coordinate the camp and Carlos's return.

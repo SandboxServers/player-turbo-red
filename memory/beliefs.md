@@ -1,7 +1,4 @@
-# Beliefs
-
-- The four-bed camp is at -208,63,-159 and remains a safe regroup point.
-- Day 37: T.J. confirmed Justin and two friends at the camp, and confirmed Carlos by sight at -187,63,-147. Carlos did not remain beside the camp group after low sun.
-- T.J. has 9 wheat, 44 wheat seeds, 1 bread, wooden tools, 3 sticks, 12 oak planks, and no armor.
-- Hunger is 17 and armor is 0; health is steady.
-- Phantoms have appeared at night before, so everyone should be together and sheltered before dusk.
+- The four-bed camp is at -208,63,-159 and has beds, a furnace, crafting table, and chest.
+- Carlos was visible at -187,63,-147 and can be reached on a route that initially encounters a blocked path.
+- Travel east and then northwest can reunite Carlos with camp, but he did not stay beside the beds after two meetings.
+- Health is steady at 19.5, hunger 17, and armor remains 0; night is dangerous and the food stock is too small.
