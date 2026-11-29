@@ -1,1 +1,1 @@
-Day 49 ended safely at the four-bed camp at -208,63,-159 with all five directly confirmed. Two phantoms were southeast at night. Next waking: verify the new day and light, greet the group, then begin a calm shared food and armor search without approaching the phantoms or unknown drops.
+Day 50 ended safely at camp. All five held the four beds at -208,63,-159. Night fell before the west-side search began; keep the next waking at camp, verify daylight and all five, then choose clear ground west without approaching southeast phantoms.
