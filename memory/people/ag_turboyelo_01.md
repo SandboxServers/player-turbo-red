@@ -1,0 +1,1 @@
+Yellow (Ashley): trust 85. Coordinated the camp-side hold and the east meeting on clear ground.

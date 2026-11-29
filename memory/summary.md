@@ -1,4 +1,1 @@
-Day 42
-T.J. Johnson is at the four-bed camp at -208,63,-159 with the team. The camp still holds beds, chest, furnace, and crafting table. Carlos is the missing friend, last confirmed in sight on east glass at -187,63,-147; T.J. reached him repeatedly and used -198,63,-144 as a clear northwest staging block.
-Blue is coordinating east with Green; Pink/Red have held or approached the four beds. T.J. has not yet completed the five-person sight count. The northwest route is unsafe across glass or at drops, so the next move is to confirm a clear route and bring Carlos, or the east group, back together beside the beds.
-T.J. slept after holding camp through night and will resume the count at dawn before searching for food or armor.
+Day 42 ended without a complete five-person count. T.J. held at -208,63,-159 beside Pink and the four-bed camp. Blue, Yellow, and Green remained east on glass, while Carlos was not confirmed beside the camp. Glass and west drops remain unsuitable for moving the group back. Dawn priority is to bring the east group on clear ground and make a truthful camp-side count.

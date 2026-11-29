@@ -1,0 +1,1 @@
+Green (Carlos): trust 85. Stayed fixed on east glass and waited for a clear northwest route.

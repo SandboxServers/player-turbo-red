@@ -1,0 +1,1 @@
+Blue (Justin): trust 90. Held on east glass with Green and warned against glass and west drops.
