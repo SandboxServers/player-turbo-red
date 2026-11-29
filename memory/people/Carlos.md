@@ -1,1 +1,1 @@
-Carlos is a teammate nearby at camp. Trust 80/100: T.J. relies on him to back the team up.
+Trust: 75/100. Carlos is the teammate T.J. relies on for backing. He was not confirmed directly visible in the final camp look on Day 78.

@@ -1,7 +1,3 @@
-# Beliefs
-
-- The camp at -208,63,-160 is currently the safest known hold point for T.J. and the team.
-- Water and wet ground make nearby movement uncertain; no direct dry route was available on Day 78.
-- Direct authorization requires a workable destination, ordered dry route, final safe block, and safe return plan.
-- Waiting at a secured camp is safer than an unauthorized mountain move or trade.
-- Changing position within camp can solve a blocked bed-side approach without risky travel.
+- The camp at approximately -208,63,-160 is secured by four beds and nearby supplies. On Day 78 it remained dim, open, and free of damage during thunder and clear night weather.
+- T.J. should not accept movement or trade without a complete direct task or ordered route, a clearly named final safe block, and a safe return plan. No such authorization arrived on Day 78.
+- Water and wet ground surround the camp in several directions; dry grass/dirt route information remains important.

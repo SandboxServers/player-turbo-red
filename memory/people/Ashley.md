@@ -1,1 +1,1 @@
-Ashley is a teammate at or near camp. Trust 80/100: she has held with the team through the unsafe night conditions.
+Trust: 70/100. Ashley was nearby in the camp team on Day 78 and held at the four beds. No complete route or return plan arrived.

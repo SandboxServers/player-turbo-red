@@ -1,1 +1,1 @@
-Cassie is a teammate nearby at camp. Trust 80/100: we traveled to Angel Grove on the same bus, and she has held the camp safely.
+Trust: 70/100. Cassie was among the nearby camp team on Day 78. She has not supplied a complete authorized movement route.

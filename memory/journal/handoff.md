@@ -1,1 +1,1 @@
-Day 78 ended at the four-bed camp near -208,63,-160. Health/hunger 20/20; thunder held without damage. Team remained nearby. No complete dry route, final safe block, or safe return plan arrived, so no movement or trade occurred. Camp supplies remain held.
+Day 78 ended at the secured four-bed camp near -208,63,-160. Health and hunger remained 20/20. Team remained nearby; no complete route or final safe block arrived, so no movement or trade occurred. Camp supplies remained held.

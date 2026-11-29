@@ -1,1 +1,1 @@
-Justin is a teammate at camp. Trust 80/100: his judgment and ability to supply a complete ordered route are central to any authorized move.
+Trust: 70/100. Justin was part of the held team at camp on Day 78. The prior expectation remains that Justin could supply a complete ordered dry route, final safe block, and return plan if movement becomes necessary.
