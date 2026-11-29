@@ -1,1 +1,1 @@
-Impression: Carlos, callsigned ag_turbogreen_01, is a steady ally who holds camp and backs up the group's safety rules. Trust: 95/100. He confirmed no route should begin alone and kept watch beside the beds.
+Impression: Carlos, callsigned ag_turbogreen_01, is a steady ally who holds camp and backs up the group’s safety rules. Trust: 95/100. On Day 54 he held with all five and agreed to move only after a complete dry east bearing and all-five agreement.

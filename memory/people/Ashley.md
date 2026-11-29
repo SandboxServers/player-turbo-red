@@ -1,1 +1,1 @@
-Impression: Ashley, callsigned ag_turboyelo_01, is attentive and firm about keeping all five together. Trust: 95/100. She repeatedly confirmed our camp and prohibited unsafe east, west, southeast, or supply moves without shared agreement.
+Impression: Ashley, callsigned ag_turboyelo_01, is attentive and firm about keeping all five together. Trust: 95/100. On Day 54 she repeatedly held camp and rejected east, west, southeast, or supply moves without shared agreement.
