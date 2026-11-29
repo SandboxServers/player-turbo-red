@@ -1,6 +1,6 @@
 # Beliefs
-- The camp at -208,63,-159 is a secured four-bed position with beds and a chest nearby.
-- The east route proposed by Justin's friends is not complete until Justin himself names every ordered dry grass/dirt step and the final safe block and every one of the five agrees directly.
-- Water, glass, and wet ground are hazards worth avoiding while traveling.
-- Clear, dim, and night conditions do not justify breaching the route and unanimity gate.
-- Holding camp is safer than movement while a phantom is visible and the route gate remains unresolved.
+
+- The secured four-bed camp at -208,63,-159 / occupied position -207,63,-158 is currently safe and should remain the holding point.
+- A complete dry grass/dirt route can be specified block by block and unanimously confirmed before travel.
+- Justin named the east route to -201,63,-159 on Day 68, and T.J., Justin, Cassie, Carlos, and Ashley all agreed directly. Movement and trade still require a separate explicit decision.
+- Clear daylight is preferable for route verification; night was dim and a phantom appeared southwest.

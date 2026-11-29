@@ -1,2 +1,3 @@
 # Justin
-Trust: 100/100. Trusted friend and fellow camp-holder. He has not yet directly supplied every ordered dry grass/dirt step and the final safe block required for movement.
+
+Trust: 100/100. Named the complete east dry grass/dirt route and gave direct agreement on Day 68. Clearly keeps camp-safe movement gates separate from route agreement.

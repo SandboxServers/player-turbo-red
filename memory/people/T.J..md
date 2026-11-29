@@ -1,2 +1,3 @@
 # T.J.
-Trust: 100/100. T.J. has held camp, kept the dry-route and unanimity gates intact, and protected the group's safety first.
+
+Trust: 100/100. Held the four-bed camp and gave direct agreement to the east dry route on Day 68. Kept movement and trade barred until a separate explicit decision.
