@@ -1,1 +1,1 @@
-Ashley is a trusted friend and camp companion. Trust: 95/100. On Day 73 she directly agreed to hold camp until a new proposal, with no movement or trade, and remained safely with the five through rain and night.
+Ashley is a trusted friend and camp companion. Trust: 95/100. She held the camp on Day 73 and Day 74 with no movement or trade until a separate proposal receives direct agreement from all five.

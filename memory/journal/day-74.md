@@ -1,0 +1,1 @@
+Day 74 began clear at the secured four-bed camp near -207,63,-158. T.J., Justin, Cassie, Carlos, and Ashley remained together with 20/20 health and hunger. The team held the camp through daylight and into night; no movement or trade occurred because no separate complete action received direct agreement from all five.
