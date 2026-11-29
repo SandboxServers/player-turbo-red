@@ -1,1 +1,1 @@
-Justin is one of the five at the camp. He is responsible for verifying complete dry grass/dirt bearings. Trust: 90/100. At dawn he is to name every step before movement.
+Justin: trusted 100. He directly verified only partial bearings and found no complete dry east or west grass/dirt route; he keeps the route hold active instead of moving the group through rejected glass or water.

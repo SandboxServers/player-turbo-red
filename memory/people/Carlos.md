@@ -1,1 +1,1 @@
-Carlos is one of T.J.'s closest backing friends and one of the five at the camp. Trust: 100/100. He held at the camp and supported the no-move rule.
+Carlos: trusted 100. He held at the four-bed camp and directly agreed to the route hold, keeping the group together with health and hunger 20/20.

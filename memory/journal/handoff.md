@@ -1,1 +1,1 @@
-Day 56 ended safely at -208,63,-159 beside the four beds. All five held; health and hunger 20/20. East glass and west y62 water remain rejected. No east, west, southeast, or supply move; wait for Justin’s complete dry grass/dirt bearing and direct agreement from T.J., Justin, Cassie, Carlos, and Ashley.
+Day 57 held at the four-bed camp -208,63,-159. All five together, 20/20 health and hunger. East glass and west y62 water rejected; no move until Justin names a complete dry grass/dirt route and all five agree directly.
