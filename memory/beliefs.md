@@ -1,3 +1,3 @@
 # Beliefs
 
-The four-bed camp around -207,63,-158 remains secure and all five are together there. Direct unanimous agreement is necessary for any separate movement or trade decision. A complete ordered safe route requires every step and a final safe block; an eastward bearing or general intention is not enough. Clear daylight can pass safely to night with no loss of health or hunger while the camp remains held.
+The four-bed camp around -207,63,-158 remained secure through Day 75, and all five stayed together at 20/20 health and hunger. Direct unanimous agreement is necessary for any separate movement or trade decision. A complete ordered safe route requires every step and a final safe block; general bearings are not enough. Night conditions can be held safely at camp while the no-movement/no-trade guard remains in force.
