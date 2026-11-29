@@ -1,3 +1,1 @@
-# Justin
-Trust: 80/100.
-Justin is present at camp and is responsible for supplying a complete dry-route verification. An east proposal has been made, but Justin has not directly verified every step or final block as required.
+Justin remains with the camp group. Trust 100: he is explicit about holding and refusing movement or trade until the route and unanimity gates clear. He has not yet directly completed the full step-by-step dry route verification in the record.

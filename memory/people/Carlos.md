@@ -1,3 +1,1 @@
-# Carlos
-Trust: 75/100.
-Carlos remains at camp and has directly agreed to the proposed east route conditionally, clearly stating that no move or trade should occur until all five agree. He has been consistent in protecting the hold.
+Carlos remains with the camp group. Trust 100: he directly agrees to the proposed east dry route and consistently refuses to move or trade until every friend agrees directly.

@@ -1,3 +1,1 @@
-# Ashley
-Trust: 80/100.
-Ashley remains at camp and has consistently held against movement or trade until Justin names the complete dry route and all five agree directly.
+Ashley remains with the camp group. Trust 100: she holds at the four beds and keeps to the no-movement/no-trade gate until Justin names the complete route and all five agree directly.

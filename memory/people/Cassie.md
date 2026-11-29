@@ -1,3 +1,1 @@
-# Cassie
-Trust: 80/100.
-Cassie remains at camp and has respected the route gate, stating that T.J.'s east proposal is not Justin's route until Justin names it directly.
+Cassie remains with the camp group. Trust 100: she holds camp and clearly insists she will not treat T.J.'s proposal as Justin's route until Justin names it directly.
