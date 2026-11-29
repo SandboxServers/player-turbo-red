@@ -1,5 +1,3 @@
 # Recent days
 
-Day 36 began in the four-bed camp at -208,63,-159. T.J. was healthy at 19.5 and hunger 17, with no armor. Justin was confirmed at -192,63,-149 and Carlos at -187,63,-147. Ashley and Cassie were near the camp beds. T.J. moved toward Justin and later returned to camp as phantoms closed in at night. A travel intent stopped six blocks short, but T.J. reached the bed area directly and rested.
-
-The camp still has beds, a furnace, crafting table, and chest. T.J.'s pack has wheat, wheat seeds, wooden tools, sticks, and oak planks. Armor and substantial food remain priorities.
+Day 37: T.J. woke near Carlos at -188,63,-146, confirmed Justin and regrouped at the four-bed camp at -208,63,-159 with Ashley and Cassie. He then confirmed Carlos by sight at -187,63,-147 and returned to camp before night. Carlos did not remain visible beside the camp group. T.J. was healthy at 19.5, hunger 17, armor 0. Pack: 9 wheat, 44 wheat seeds, 1 bread, wooden tools, 3 sticks, and 12 oak planks. Camp retains beds, furnace, crafting table, and chest. Next: confirm Carlos at dawn and continue the search for food and armor.

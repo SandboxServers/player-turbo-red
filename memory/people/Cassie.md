@@ -1,1 +1,4 @@
-Cassie was near the bed camp on Day 36 and spoke from the camp area. Trust: 90/100. T.J. regards her as safe and wants to keep her together with the group.
+Name: Cassie
+Trust: 85/100
+Impression: A close friend from the bus and a dependable camp ally.
+Evidence: Cassie was seen at or near the four-bed camp with T.J., Justin, and Ashley.

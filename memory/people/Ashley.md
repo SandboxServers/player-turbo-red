@@ -1,1 +1,4 @@
-Ashley was confirmed near the four-bed camp on Day 36 and helped coordinate the regroup. Trust: 90/100. T.J. wants her, Cassie, Justin, and Carlos kept safe together.
+Name: Ashley
+Trust: 85/100
+Impression: A dependable friend who was confirmed together at the camp beds.
+Evidence: Ashley was seen at or near the four-bed camp with Justin, Cassie, and T.J.
