@@ -1,1 +1,1 @@
-Trust: 100/100. Cassie held with all four friends through Day 63 and agreed to no movement or trade until Justin names every dry grass/dirt step and all five agree.
+Trust: 100/100. Cassie held with T.J., Justin, Carlos, and Ashley through Day 64. She maintained the rule that no movement or trade may happen until Justin names a complete dry route and all five agree directly.

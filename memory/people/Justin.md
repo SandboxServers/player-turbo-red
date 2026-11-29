@@ -1,1 +1,1 @@
-Trust: 100/100. Justin held at the four beds through Day 63 and repeated the dry-route rule. He has not named a complete dry grass/dirt route for direct unanimous agreement.
+Trust: 100/100. Justin held at the four beds through Day 64 and directly agreed to the no-movement/no-trade gate. He had not named every dry grass/dirt step of one complete route, so the group remained still.

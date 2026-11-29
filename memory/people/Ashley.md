@@ -1,1 +1,1 @@
-Trust: 100/100. Ashley held with the group through Day 63 and maintained the direct unanimous-agreement rule for any movement or trade.
+Trust: 100/100. Ashley held at the four-bed camp through Day 64 and maintained the direct unanimous-agreement rule before any movement or trade.
