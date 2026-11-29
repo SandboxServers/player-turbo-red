@@ -1,1 +1,2 @@
-Cassie: trusted 100. She held with T.J., Justin, Carlos, and Ashley at the four beds and directly agreed to no route or supply move until Justin names every dry step and all five consent.
+# Cassie
+Trust: 100/100. Cassie traveled with T.J. to Angel Grove and held together with all five at the four-bed camp. She directly agreed to the no-move hold until Justin verifies a complete dry grass/dirt route and all five agree.
