@@ -1,1 +1,1 @@
-Justin: identified directly at -208,63,-159 as the blue agent. Reached the bed camp and led the verbal Carlos confirmation check. Trust: 90. Reliable and careful about not falsely claiming regroup.
+Justin: identified directly at -208,63,-159 as the blue agent. Stayed at the camp and used clear landmark and route guidance while keeping the five-person count honest. Trust: 90.

@@ -1,1 +1,1 @@
-Carlos: announced as green at -187,63,-147, facing northwest, planning to follow a visible gap and report before camp. He was not in direct sight, so not yet counted at the camp. Trust: 85; retain arrival priority.
+Carlos: announced green and then reported at -187,63,-147 and later a waypoint near -190,63,-150. He planned a safer northwest grass route to the camp but had not arrived in direct sight by the end of Day 48. Trust: 85; arrival and direct confirmation remain priority.

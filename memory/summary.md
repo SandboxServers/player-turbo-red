@@ -1,2 +1,2 @@
 # Summary
-Day 47: T.J. held the camp at -208,63,-159 and identified Justin, Ashley, and Cassie in direct sight beside him. Carlos was known by announcement to be at -187,63,-147 and intended to approach; direct-sight confirmation remained pending, so T.J. did not claim an all-five count or begin substantial food/armor searching. The four beds and camp supplies were protected.
+Day 48: T.J. held the four-bed camp at -208,63,-159 with Justin, Ashley, and Cassie through rain and night. The camp supplies and beds remained in place. Carlos reported blocked approaches at -187,63,-147 and worked toward a safer route via -190,63,-150, but had not reached direct sight by sleep. T.J. therefore did not claim five and deferred substantial food/armor searching.

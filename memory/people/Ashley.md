@@ -1,1 +1,1 @@
-Ashley: identified directly at -208,63,-159 as the yellow agent. Confirmed the three nearby companions and refused to claim Carlos confirmed until visible by name. Trust: 90.
+Ashley: identified directly at -208,63,-159 as the yellow agent. Held the camp and emphasized that five would not be claimed until Carlos was visible. Trust: 90.

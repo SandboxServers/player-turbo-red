@@ -1,1 +1,1 @@
-Cassie: identified directly at -208,63,-159 as the pink agent. At -208,63,-160 beside the bed camp. Trust: 90.
+Cassie: identified directly at -208,63,-159 as the pink agent. Stayed beside the bed camp and directed Carlos toward clear grass and the landmark. Trust: 90.
