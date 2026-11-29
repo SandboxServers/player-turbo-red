@@ -1,1 +1,1 @@
-Handoff: Day 72 held safely at -207,63,-158 with Justin, Cassie, Carlos, and Ashley. Health and hunger 20/20, clear camp, night dim. No movement or trade occurred; no separate all-five named action was authorized. A phantom is 16.6 blocks east and high, but camp remains held.
+Handoff: Day 72 held safely at the four-bed camp around -207,63,-160 with Justin, Cassie, Carlos, and Ashley. Health and hunger 20/20. No movement or trade occurred. A nearby phantom moved north and away; no injury. No separate all-five named action was authorized.
