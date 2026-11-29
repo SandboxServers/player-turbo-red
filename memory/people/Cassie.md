@@ -1,2 +1,1 @@
-# Cassie
-Trust: 100/100. Cassie traveled with T.J. to Angel Grove and held with all five at the four-bed camp. Through Day 59 she directly maintained the no-move hold until Justin verifies a complete dry grass/dirt route and all five agree.
+Trust: 95/100. Cassie directly counted the group and stayed at the four-bed camp, explicitly refusing to follow or trade with the southeast wandering trader because it might become an unsafe move.
