@@ -1,1 +1,3 @@
-Cadacious is our team leader and mentor, like Zordon. Trust 100/100. On Day 77, Cadacious directly asked T.J. and the Rangers to join a mountain digging effort. T.J. remained at the secured camp because the invitation did not include a complete safe route, final safe block, or return plan.
+# Cadacious
+
+Gave broad mountain-mining instructions but did not supply T.J. with a complete route, named final safe block, and return plan. Trust for direct authorization: 70/100; trust for route completeness is 20/100 until details arrive.

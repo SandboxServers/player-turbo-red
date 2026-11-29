@@ -1,1 +1,1 @@
-Day 77 holding at secured camp -208,63,-160. Cadacious directly invited the team to mine the mountain, but supplied no complete ordered safe route, final safe block, or return plan. Health/hunger 20/20, clear and bright. Hold camp until a clear route/task arrives.
+Day 77 ended safely at the secured camp -208,63,-160. Health/hunger 20/20. Hold there until Cadacious supplies T.J. a complete direct task and route, or Justin supplies a complete ordered route, final safe block, and return plan.
