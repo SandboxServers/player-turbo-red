@@ -1,1 +1,1 @@
-Held the four-bed camp at -208,63,-159 after waking 28. Four teammates were in sight; Carlos remained at -187,63,-147 on glass. The count remains unconfirmed. Health and hunger steady; no food or armor search launched.
+Day 45: T.J., Justin, Cassie, and Ashley held the four-bed camp at -208,63,-159 on clear grass. Carlos remained northwest/at the glass route and was not in direct sight. Count remains four confirmed, five unconfirmed. No food or armor search; health/hunger steady.
