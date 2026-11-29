@@ -1,1 +1,1 @@
-Justin is a trusted friend and camp companion. Trust: 95/100. He held the camp on Day 73 and Day 74 with no movement or trade.
+Trust 100/100. Justin is part of the secured camp hold. T.J. will not move until Justin supplies a complete ordered dry route, final safe block, and return plan.

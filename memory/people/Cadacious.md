@@ -1,1 +1,1 @@
-Cadacious gave a broad mountain-mining order, not a workable route or safe return plan. Trust: 40/100. T.J. will not move under broad language until a complete destination and return plan are provided.
+Trust 70/100. Cadacious has given mountain mining language in the past, but no complete direct task with destination, dry route, final safe block, and return plan arrived for Day 78.

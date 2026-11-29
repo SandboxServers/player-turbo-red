@@ -1,1 +1,1 @@
-Ashley is a trusted friend and camp companion. Trust: 95/100. She held the camp on Day 73 and Day 74 with no movement or trade.
+Trust 100/100. Ashley held at camp during Day 78 and is part of the secured four-person plus T.J. team.
