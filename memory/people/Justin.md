@@ -1,0 +1,1 @@
+Justin Stewart is a twelve-year-old friend in the blue role. Trust: 100/100. He was 19 blocks southeast of camp, holding dirt, and had answered that he was brave and eager to help. His safety is T.J.'s first priority.

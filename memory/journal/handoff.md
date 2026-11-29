@@ -1,1 +1,1 @@
-At camp on Day 35. Four beds, furnace, chest, and crafting table. Ashley is adjacent, Justin is about 19 blocks away, Cassie says she is safe nearby. T.J. was hit twice by phantoms and retreated. Next: health and shelter first, then chest supplies and regrouping.
+Day 36 handoff: camp at -208,63,-159, with Ashley adjacent and Justin 19 blocks southeast. Chest opened but supplied no visible inventory change. Phantoms were close overnight and stopped sleep; daylight is now clear. Confirm Justin and Carlos, find food and armor, and settle camp before night.
