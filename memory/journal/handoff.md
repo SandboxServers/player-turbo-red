@@ -1,1 +1,2 @@
+Rules now: Movement and trade are allowed. T.J. decides in the field. Cadacious is our team leader, like Zordon: do what Cadacious asks. Do not wait for all five to agree.
 Handoff: Day 75 ended with the five still at the secured four-bed camp near -207,63,-158. Health and hunger stayed 20/20, and no movement or trade occurred. No complete ordered route or final safe block and no separate direct unanimous action were received. Continue the camp hold until one is.

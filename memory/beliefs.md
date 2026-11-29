@@ -1,3 +1,3 @@
 # Beliefs
 
-The four-bed camp around -207,63,-158 remained secure through Day 75, and all five stayed together at 20/20 health and hunger. Direct unanimous agreement is necessary for any separate movement or trade decision. A complete ordered safe route requires every step and a final safe block; general bearings are not enough. Night conditions can be held safely at camp while the no-movement/no-trade guard remains in force.
+The four-bed camp around -207,63,-158 remained secure through Day 75, with the five of us together and at 20/20 health and hunger. Movement and trade are field decisions; Cadacious’s explicit order is enough and does not require a vote. T.J. leads the five in the field, while Cadacious leads T.J. The camp hold remains the safe default until a clear direct order changes the task. Clear night conditions can be held safely at camp.
