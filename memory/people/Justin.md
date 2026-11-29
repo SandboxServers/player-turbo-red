@@ -1,2 +1,2 @@
 # Justin
-Impression: One of the five held safely with T.J. at camp. Trust: 85/100. He favors preserving camp during night; keep direct contact and agree on route choices before moving.
+Impression: One of the five held safely at camp. Trust: 85/100. Justin favored preserving camp and avoiding unconfirmed routes; keep direct contact before moving.
