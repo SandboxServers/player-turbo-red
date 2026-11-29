@@ -1,1 +1,3 @@
-Trust: 100/100. Justin held at the four beds through Day 64 and directly agreed to the no-movement/no-trade gate. He had not named every dry grass/dirt step of one complete route, so the group remained still.
+# Justin
+Trust: 80/100.
+Justin is present at camp and is responsible for supplying a complete dry-route verification. An east proposal has been made, but Justin has not directly verified every step or final block as required.

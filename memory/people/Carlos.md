@@ -1,1 +1,3 @@
-Trust: 100/100. Carlos held with the group through Day 64 and backed the unanimous dry-route hold rule. The camp, beds, chest, and reserves remained secured.
+# Carlos
+Trust: 75/100.
+Carlos remains at camp and has directly agreed to the proposed east route conditionally, clearly stating that no move or trade should occur until all five agree. He has been consistent in protecting the hold.

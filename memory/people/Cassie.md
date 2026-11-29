@@ -1,1 +1,3 @@
-Trust: 100/100. Cassie held with T.J., Justin, Carlos, and Ashley through Day 64. She maintained the rule that no movement or trade may happen until Justin names a complete dry route and all five agree directly.
+# Cassie
+Trust: 80/100.
+Cassie remains at camp and has respected the route gate, stating that T.J.'s east proposal is not Justin's route until Justin names it directly.

@@ -1,1 +1,3 @@
-Trust: 100/100. Ashley held at the four-bed camp through Day 64 and maintained the direct unanimous-agreement rule before any movement or trade.
+# Ashley
+Trust: 80/100.
+Ashley remains at camp and has consistently held against movement or trade until Justin names the complete dry route and all five agree directly.
