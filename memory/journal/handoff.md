@@ -1,1 +1,1 @@
-Waking: Day 77 ended safely at the four-bed camp near -208,63,-160. Health/hunger 20/20, with nearby teammates. No complete route or return plan arrived. Continue holding camp until Cadacious supplies a complete direct task or Justin supplies a complete ordered route, final safe block, and return plan.
+Day 78 at the four-bed camp -208,63,-160. Health/hunger 20/20. Team nearby; thunder but no damage. Holding because no complete dry route, final safe block, or return plan arrived. Bed, chest, furnace, table and bread are untouched.
