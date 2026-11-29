@@ -1,1 +1,1 @@
-Trust: 100/100. Carlos held at the four beds and continued backing T.J., with no route or supply move until unanimous dry-route agreement.
+Trust: 100/100. Carlos held with T.J., Justin, Cassie, and Ashley at the camp on Day 62 and directly backed the unanimous dry-route hold rule.
