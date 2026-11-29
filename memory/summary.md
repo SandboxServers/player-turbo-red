@@ -1,7 +1,7 @@
 # Summary
 
-Day 72 began and ended safely at the secured four-bed camp around -207,63,-160 beside Justin, Cassie, Carlos, and Ashley. T.J., Justin, Cassie, Carlos, and Ashley remained at 20/20 health and hunger.
+Day 73 began in rain at the secured four-bed camp near -207,63,-158. T.J., Justin, Cassie, Carlos, and Ashley remained together at 20/20 health and hunger.
 
-No movement or trade was made. The east dry route remains agreed but requires a separate, explicit, all-five named movement action before use. Cadacious remained outside the camp and issued no accepted override.
+Justin proposed an exact hold action: remain at the four-bed camp until a new proposal, with no movement or trade. All five agreed directly, including T.J.
 
-During dim clear night, a phantom appeared near camp and later moved north. The group stayed at the beds and remained uninjured. T.J. closed the day in place and recorded that no separate unanimous action was restated.
+No movement or trade occurred. The beds, chest, furnace, crafting table, and camp remained intact. Rain is now a new weather condition to consider; a separate unanimous named action remains necessary before any future route or camp change.

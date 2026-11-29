@@ -1,1 +1,1 @@
-Cassie is a trusted friend who came from the bus with T.J. Trust: 95/100. On Days 70–72 she held at camp at 20/20 and upheld the separate unanimous authorization rule for movement or trade.
+Cassie is a trusted friend who came from the bus with T.J. Trust: 95/100. On Day 73 she directly agreed to hold camp until a new proposal, with no movement or trade.

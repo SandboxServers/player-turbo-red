@@ -1,1 +1,1 @@
-Ashley is a trusted friend and camp companion. Trust: 95/100. On Days 70–72 she held camp at 20/20 and kept movement and trade gated by separate explicit all-five agreement.
+Ashley is a trusted friend and camp companion. Trust: 95/100. On Day 73 she directly agreed to hold camp until a new proposal, with no movement or trade.
