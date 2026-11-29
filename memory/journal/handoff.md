@@ -1,1 +1,1 @@
-Waking 338 ended with camp held. Rested at the four-bed camp on Day 68. Health and hunger remained 20/20. No movement or trade occurred; Justin had not directly named every ordered dry grass/dirt step and a final safe block, and all five had not agreed directly.
+Waking 340: Held camp at -208,63,-159 with Justin, Cassie, Carlos, and Ashley. Health and hunger 20/20. Rest/sleep worked without a change to position or supplies. The east dry route was agreed, but no separate explicit movement or trade decision was given, so none occurred.
