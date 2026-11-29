@@ -1,7 +1,6 @@
 # Beliefs
-- The four-bed camp at -208,63,-159 is secured and can hold all five together.
-- Ripe wheat lies west of camp, but clear, dry ground must be found before moving toward it.
-- Southeast phantoms are a recurring night danger to avoid.
-- Shared bread in the camp chest has restored hunger to 20 for the group.
-- Rain, dim light, and nightfall change search plans quickly.
-- Nightfall is a reason to hold the camp rather than improvise a wet or unknown route.
+- The four-bed camp at -208,63,-159 is secured and is the group's current shelter.
+- All five remain together and should verify one another directly before moving.
+- The west-side patch is wet; no dry west route is confirmed.
+- Southeast ground has phantoms or other danger and should be avoided.
+- Clear grass/dirt ground north toward -165 has been used as a short safe drill; unknown or water-bearing routes should not be crossed without agreement.

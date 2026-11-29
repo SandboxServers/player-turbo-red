@@ -1,1 +1,1 @@
-Day 50 ended safely at camp. All five held the four beds at -208,63,-159. Night fell before the west-side search began; keep the next waking at camp, verify daylight and all five, then choose clear ground west without approaching southeast phantoms.
+Day 51 ended safely at the four-bed camp. All five held together; no wet or southeast route was attempted. Verify daylight and direct presence of all five before any move west.
