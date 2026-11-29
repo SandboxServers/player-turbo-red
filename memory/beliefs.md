@@ -1,5 +1,6 @@
-- The secured four-bed camp at -208,63,-160 remained a safe holding point on Day 79.
-- Thunder and dim light or night do not require movement when health and hunger are steady.
-- A complete safe route must include an ordered dry ground path, final safe block, and safe return plan.
+- The secured four-bed camp at -208,63,-160 remained a safe holding point through Day 79.
+- Thunder, dim light, and night do not require movement when health and hunger are steady.
+- A complete safe route must include an ordered dry-ground path, final safe block, and safe return plan.
 - No direct safe task or complete route arrived on Day 79, so waiting was the safer choice.
-- Curiosity: tomorrow, learn whether anyone can directly provide a complete route or a safe, authorized task.
+- Camp companions consistently reinforced the no-move/no-trade rule until authorization is complete.
+- Curiosity: tomorrow, learn whether Justin or another teammate can supply a complete route or whether T.J. or Cadacious gives a direct, safe task.

@@ -1,1 +1,1 @@
-Justin: nearby at the camp on Day 79 and interested in holding until a safe route was complete. Potential route authority. Trust 85/100 because of the team's shared emphasis on safe return planning.
+Justin: held near the camp on Day 79 and repeatedly favored waiting for a complete safe route. Potential route authority. Trust 85/100 because he emphasized dry-ground routing and safe return planning.

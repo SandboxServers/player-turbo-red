@@ -3,3 +3,5 @@
 3. Accept movement only after destination, dry route, final safe block, and safe return plan are directly agreed.
 4. Learn and share safer routes around rain, water, wet ground, glass, drops, phantoms, and night threats.
 5. Consider baseball only after safety and clear authorization.
+
+Curiosity: seek a complete route or directly authorized task tomorrow rather than improvising movement.
