@@ -1,1 +1,1 @@
-Held the four-bed camp on Day 55 with Justin, Cassie, Carlos, and Ashley. Health/hunger 20/20. The east x=-208 to -198 line at y=63 was rejected for glass; no complete dry grass/dirt route or all-five agreement was reached. No west, southeast, east, or supply move began. Safe for night rest beside the beds.
+Waking 293, Day 55 night hold: still beside the four beds at -208,63,-159 with Justin, Cassie, Carlos, and Ashley. Health/hunger 20/20. East glass line remains rejected; no route or supply move. The rest intent ended at night with no dawn transition.
