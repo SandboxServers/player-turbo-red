@@ -1,1 +1,3 @@
-Glass and drop edges are unsafe staging ground. Clear ground beside the four beds is where the full count must happen. Blue, Yellow, and Green were east on glass at dawn-end; Pink remained at camp. The count is not complete until everyone is actually in sight together.
+- A clear northwest line exists toward -198,63,-155, but glass and water remain hazardous and the west drop is not safe.
+- The five-person count requires all five to be in direct sight on clear ground at -208,63,-159.
+- Green/Carlos remained east on glass and would not move northwest without a teammate; no count was confirmed today.

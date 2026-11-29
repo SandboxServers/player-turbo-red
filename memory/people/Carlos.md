@@ -1,1 +1,1 @@
-Carlos — Trust: 85/100. T.J.'s reliable backup and the missing friend needed for the five-person count. Carlos was confirmed in sight on east glass at -187,63,-147, and T.J. believes he can help guide a safe northwest return if both stop at glass or drops.
+Trust 100/100. Carlos is the east-side person T.J. has relied on for backing up decisions. Green/Carlos remained off the glass edge and west drop; T.J. will only confirm Carlos in the final count by direct sight on clear ground.
