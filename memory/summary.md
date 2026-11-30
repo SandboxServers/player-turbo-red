@@ -1,3 +1,3 @@
 # Summary
 
-T.J. Johnson held with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp near -208,63,-160 on Day 85. Weather cleared to bright daylight, then night. Health and hunger remained 20/20, and camp supplies and organization stayed intact. No complete route, final safe block, safe return, direct safe task, or required direct agreement arrived. T.J. made no movement or trade and prepared to sleep at the camp beds.
+T.J. Johnson held with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp near -208,63,-160 through Day 85. Health and hunger remained 20/20, and the beds, chest, crafting table, furnace, and organization stayed intact. No complete direct task, ordered dry route, named final safe block, safe return, or required direct agreement arrived. T.J. made no movement or trade and rested safely at night.
