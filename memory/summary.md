@@ -1,3 +1,3 @@
 # Summary
 
-On Day 83, T.J. held at the secured four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, and Ashley. Health and hunger stayed 20/20 through dim clear nighttime. Camp supplies and equipment remained intact. No complete ordered route, final safe block, safe return plan, or direct safe task arrived, so the team did not move or trade. A phantom was visible north of camp but caused no damage.
+On Day 84, T.J. held with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp near -208,63,-160. Health and hunger remained 20/20. The team heard requests for a complete ordered dry route, but no complete route, named final safe block, safe return, or direct T.J./Cadacious task arrived. No movement or trade was made. Camp supplies and organization remained intact. The next useful event would be a complete authorized task or exact route and return accepted directly by the required people.

@@ -1,0 +1,1 @@
+Held the team at the secured four-bed camp near -208,63,-160 through Day 84. Justin, Cassie, Carlos, and Ashley remained together. Health and hunger stayed 20/20, the camp equipment stayed intact, and no complete ordered dry route, named final safe block, safe return, or direct T.J./Cadacious task arrived. We made no movement or trade and kept clear of the surrounding water.
