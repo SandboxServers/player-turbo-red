@@ -1,1 +1,1 @@
-Day 112 ended safely at the bed cluster. Hold the camp and team; do not move or trade without complete direct authorization and an exact route-and-return.
+Day 112 ended safely at the bed-cluster camp. Hold camp and team; no move or trade without complete direct authorization and an exact route-and-return.
