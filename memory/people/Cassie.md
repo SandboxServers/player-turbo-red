@@ -1,3 +1,1 @@
-# Cassie
-
-Trust: 80/100. Cassie held beside the bed cluster through Day 85 and reinforced the no-movement-without-safe-authorization policy.
+Cassie: held with the team at the four-bed camp on Day 86 and asked whether anyone had learned anything useful. Trust 75/100: calm and aligned on requiring a complete route/return or direct safe task before movement or trade.

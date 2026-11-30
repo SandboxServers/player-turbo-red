@@ -1,3 +1,1 @@
-# Ashley
-
-Trust: 80/100. Ashley held with the core team at camp through Day 85; no new task or route arrived.
+Ashley: held near the team at the four-bed camp on Day 86. Trust 75/100: present and consistent with the camp safety posture; no complete movement authorization arrived.

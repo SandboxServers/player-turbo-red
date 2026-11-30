@@ -1,3 +1,1 @@
-# Carlos
-
-Trust: 80/100. Carlos held with T.J.'s core team through Day 85 and relied on clear authorization before movement.
+Carlos: held at the bed cluster with the team on Day 86. Trust 85/100: reliable backup and consistent with the no-move/no-trade safety rule despite health and hunger remaining high.

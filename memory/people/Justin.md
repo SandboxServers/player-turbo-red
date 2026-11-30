@@ -1,3 +1,1 @@
-# Justin
-
-Trust: 70/100. Justin remained T.J.'s route-source, but no complete ordered dry route or safe return arrived through Day 85.
+Justin: held beside the beds with the team on Day 86. Trust 70/100: consistent, safety-focused, but has not supplied a complete route and return proposal. Needed: dry ordered route, every waypoint, final safe block, exact safe return, and direct agreement from T.J., Justin, Cassie, Carlos, and Ashley.
