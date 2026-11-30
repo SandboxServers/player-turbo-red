@@ -1,1 +1,1 @@
-Ended Day 95 at the four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, and Ashley. Held safely through clear night; health and hunger 20/20. No complete task or route-and-return and no direct required-team agreement arrived, so there was no move or trade.
+Day 95 ended safely at the four-bed camp near -208,63,-160. Health and hunger 20/20. No complete task or route-and-return arrived; no move or trade. Keep camp held until explicit complete authorization.

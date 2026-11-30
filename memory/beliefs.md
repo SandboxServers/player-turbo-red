@@ -1,7 +1,7 @@
 # Beliefs
 
-- The secured four-bed camp near -208,63,-160 is the team's safe hold point while no complete task or route is authorized.
-- Movement or trade requires a complete destination, dry route, every waypoint, final safe block, exact safe return, and direct agreement from the required people.
-- On Day 95, clear weather changed to dusk and night; health and hunger remained 20/20 and the camp hold remained safe.
-- A nearby wandering trader does not itself authorize trade or travel.
-- Camp equipment and team position can remain stable through a clear night without a new task or route; curiosity next is whether a complete authorized plan arrives on the next day.
+- Camp at -208,63,-160 has six nearby white beds, a crafting table, a furnace, chest, water, glass, and nearby wheat.
+- The four-bed camp can be held through clear nights with the team together and health and hunger at 20/20.
+- A wandering trader's presence is not sufficient authorization to move or trade; only a complete direct task or complete route-and-return plan plus the required agreements establish safe basis.
+- Clear-night holding can fail to be considered complete rest if a bed or path is obstructed, but the camp remained together.
+- Learned today: glass is visible around the camp, and nearby water is part of the terrain to account for in any future route.
