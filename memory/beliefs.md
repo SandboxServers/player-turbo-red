@@ -1,8 +1,8 @@
 # Beliefs
 
-- The secured camp at -208,63,-160 is a safe hold point while the team waits for complete authorization.
-- Movement requires a complete ordered route, a named final safe block, and a safe return plan, or a directly given safe task.
-- The team remained cohesive through Day 83: rain and dim night did not change the no-movement hold.
-- Health and hunger remained steady at 20/20 through the night held at camp.
-- Cassie, Carlos, Justin, and Ashley remained committed to camp-holding until a route or task was complete.
-- New curiosity: find a complete dry route or direct safe task that the team can agree to before movement.
+- The secured four-bed camp is at -208,63,-160, with chest, furnace, crafting table, beds, and nearby bread supply. The camp remains a safer place than improvised travel in rain or at night.
+- Movement requires a complete route, a final safe block, and a safe return plan directly agreed in advance.
+- As of Day 83, no complete route or direct safe task arrived.
+- Health and hunger remained 20/20 through the hold.
+
+Curiosity: seek a complete route or directly authorized task; a safe, ordered move would be more useful than further speculation.
