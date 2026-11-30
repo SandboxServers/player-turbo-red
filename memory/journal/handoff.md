@@ -1,1 +1,1 @@
-Day 111 wake 535: T.J. held at -188,63,-159 by the secured bed cluster through rain and thunder, then clear bright weather. Health and hunger 20/20. Camp intact. No complete direct Cadacious task or exact Justin route-and-return with every waypoint and direct required-person agreement arrived, so no move or trade was made. Team nearby is holding the same rule.
+Day 112 ended safely at the bed cluster. Hold the camp and team; do not move or trade without complete direct authorization and an exact route-and-return.

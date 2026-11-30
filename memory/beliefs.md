@@ -1,9 +1,7 @@
 # Beliefs
 
-- The bed-cluster camp remained secure through Day 111, with beds, chests, furnaces, white wool, and organization intact.
-- Nearby teammates continued to state and follow the no-move/no-trade rule until a complete authorized task or exact route-and-return is supplied.
-- Clear authorization and a complete, agreed return route are worth more than speculative travel.
-- Holding through Day 111 preserved 20/20 health and hunger and produced no new route or safety information.
-- Rain, thunder, dim light, and clearing passed without new danger inside the bed cluster.
-- The camp remains secure at -187,63,-159.
-- Next, T.J. is curious whether an authorized direct task or exact route-and-return will arrive from Cadacious or Justin. It is worth sharing with Justin, Cassie, Carlos, and Ashley before any move.
+- The secured bed-cluster camp remained intact through Days 111–112, with beds, chests, furnaces, white wool, and organization preserved.
+- Nearby teammates, including Cassie, Carlos, Justin, and Ashley, continued to require a complete authorized task or exact agreed route-and-return before moving or trading.
+- Dusk and night at the camp passed safely; T.J. kept 20/20 health and hunger.
+- Clear authorization and a complete, agreed return route remain more valuable than speculative travel.
+- Next, T.J. is curious whether a direct task or exact route-and-return will arrive. It should be shared with Justin, Cassie, Carlos, and Ashley before any move.
