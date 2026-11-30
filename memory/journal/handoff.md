@@ -1,1 +1,1 @@
-Held through Day 83 at the secured four-bed camp near -208,63,-160. Team stayed together; health and hunger remained 20/20, and no complete route, final safe block, safe return, or direct safe task arrived. No movement or trade occurred.
+Day 83 held at the secured four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, and Ashley nearby. Health and hunger 20/20. Rain and dim night; no complete route, final safe block, safe return, or direct safe task arrived. No movement or trade. Hold the team together until clear authorization.
