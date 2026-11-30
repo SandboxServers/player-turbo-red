@@ -1,1 +1,1 @@
-Day 107 ended safely. No complete direct task or exact route-and-return arrived. Hold at the camp, preserve beds/chests/resources, and do not move or trade without Cadacious's complete direct authorization or Justin's exact route-and-return with every required direct agreement.
+Day 108 held safely at -189,63,-159. Health and hunger 20/20. No complete task or exact route-and-return arrived; preserve camp and do not move or trade without authorization.
