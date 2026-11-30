@@ -1,1 +1,1 @@
-Held at the secured four-bed camp near -208,63,-160 through Day 99. Health and hunger 20/20; team nearby; camp intact. No complete direct task or route-and-return arrived, so no move or trade.
+Held the secured four-bed camp through Day 99. Health and hunger 20/20; team nearby; camp intact. No complete direct task or route-and-return arrived; no move or trade.

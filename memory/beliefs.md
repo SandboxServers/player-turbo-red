@@ -1,6 +1,1 @@
-# Beliefs
-
-- The secured four-bed camp near -208,63,-160 remained safe and intact through Day 99.
-- No complete direct task or route-and-return authorization arrived on Day 99.
-- Holding together with Justin, Cassie, Carlos, and Ashley remains safer than unapproved movement or trade.
-- The team has not found a reason to change the camp-safety policy.
+Day 99 taught me that clear, dim, and dusk conditions can change without producing the authorization or route needed for travel. A complete direct task or a complete ordered route-and-return is still not enough unless every required waypoint, final safe block, exact safe return, and person’s agreement are present. Safer routes remain untested and unanswered questions include rain, wet ground, glass, drops, phantoms, and night threats.
