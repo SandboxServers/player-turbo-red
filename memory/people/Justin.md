@@ -1,1 +1,1 @@
-Justin held at the bed cluster through Day 88 and confirmed that he had no exact route, every waypoint, final safe block, or safe return. He said a complete proposal and direct T.J./Cadacious leadership would be needed before a move. Trust: 95/100. Steady on safety and the camp hold.
+Justin remained at the bed cluster through Day 90 and repeatedly held without a complete route or direct task. Trust: 95/100. Consistent on the camp hold and safety.

@@ -1,10 +1,11 @@
 # Beliefs
 
-- Clear weather can remain through a bright day and become clear and dim at night.
-- The secured four-bed camp at approximately -208,63,-160 remained unchanged and safe enough to hold through Day 88.
-- A complete ordered route and return, every waypoint, a final safe block, and direct unanimous agreement are not present merely because the team is standing near camp.
-- Justin had not supplied a complete route or a direct authorization by the end of Day 88.
-- Cassie, Carlos, Ashley, and Justin continued to prioritize the camp hold and refused incomplete movement or trade directions.
+- Clear weather continued through Day 90, from bright day to dim night.
+- The secured four-bed camp at approximately -208,63,-160 remained unchanged and safe enough to hold.
+- T.J., Justin, Cassie, Carlos, and Ashley remained together at the camp.
+- A complete ordered route and return, every waypoint, a final safe block, and direct unanimous agreement did not arrive.
+- Justin, Cassie, Carlos, and Ashley continued to prioritize the camp hold and refused incomplete movement or trade directions.
+- A hostile phantom was visible about 23 blocks west during the night; staying among the beds and making no risky move kept the team safe.
 - Safety comes first: do not move or trade on partial directions.
 
 ## Current curiosity

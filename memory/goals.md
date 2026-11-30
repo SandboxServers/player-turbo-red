@@ -7,4 +7,4 @@
 5. Consider baseball only after safety and clear authorization.
 
 ## Current curiosity
-Whether Justin or someone else supplies a complete route and return or a direct safe task, and whether clear weather continues.
+Whether a complete route and return or direct safe task arrives, and whether clear weather continues.
