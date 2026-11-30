@@ -1,7 +1,5 @@
 # Beliefs
-
-- The four-bed camp near -208,63,-160 is a secure holding point while health and hunger remain stable.
-- No move or trade is permitted without a complete destination, ordered route, every waypoint, final safe block, exact safe return, and direct agreement from every required person.
-- Water, glass, rain, wet ground, drops, phantoms, and night threats remain route risks that need direct learning and sharing.
-- Holding beside the bed cluster worked through bright Day 97 and a dim thunder night; health and hunger remained 20/20.
-- A nearby bed cluster may be used for rest, but a sleep attempt can fail if the way is blocked. Preserve the camp and try a clear nearby bed rather than forcing the same approach.
+- The four-bed camp at -208,63,-160 is secured, and its beds, chest, furnace, crafting table, tools, and organization matter.
+- Resting near the camp completed a partial sleep cycle during Night 97; rain and dim light caused no losses.
+- No move or trade is safe unless Cadacious gives a complete direct task and workable route, or Justin supplies a complete ordered route with every waypoint, final safe block, exact safe return, and every required person's direct agreement.
+- Kiraifayi is near the camp, but no complete task or route request involving T.J. was established.

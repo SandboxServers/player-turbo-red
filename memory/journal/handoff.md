@@ -1,1 +1,1 @@
-Held safely at the four-bed camp near -208,63,-160 through Night 96. Health and hunger 20/20; no complete task or route-and-return and no move or trade. Bed sleep attempt was blocked, but no possessions or health changed.
+Held at the four-bed camp near -208,63,-160 through Day 97; health and hunger 20/20. Rest cycle began. No complete task or route-and-return and no move or trade.
