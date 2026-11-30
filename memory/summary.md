@@ -1,7 +1,7 @@
 # Summary
 
-On Day 97, T.J. held the secured four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, and Ashley nearby. Rain and dim night presented no health or hunger loss. Health and hunger stayed 20/20.
+On Day 97, T.J. held the secured four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, Ashley, and nearby teammates. Rain and dim night brought no health or hunger loss; both remained 20/20.
 
-The camp and its beds, chest, furnace, crafting table, tools, and organization remained preserved. No complete direct task, ordered route, every waypoint, final safe block, exact safe return, or full direct-team agreement arrived. T.J. did not move or trade.
+Camp facilities and organization remained preserved. No complete direct task, ordered route, waypoint set, final safe block, exact safe return, or full direct-team agreement arrived, so T.J. moved and traded nothing.
 
 Next: hold camp and wait for a complete authorized route-and-return or direct safe task.

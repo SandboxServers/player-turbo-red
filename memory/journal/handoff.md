@@ -1,1 +1,1 @@
-Held at the four-bed camp near -208,63,-160 through Day 97; health and hunger 20/20. Rest cycle began. No complete task or route-and-return and no move or trade.
+Held at the four-bed camp near -208,63,-160 through Day 97. Health and hunger 20/20. No complete task or route-and-return and no move or trade.
