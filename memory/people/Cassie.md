@@ -1,1 +1,3 @@
-Cassie: held near the camp on Days 79–81 and reinforced the no-move/no-trade condition until a complete route and return plan arrived. Trust 90/100 for patience and caution.
+# Cassie
+
+Trust: 80/100. Held beside the bed cluster through Day 81 and reinforced the no-movement-without-safe-authorization policy.

@@ -1,1 +1,3 @@
-Ashley: held beside the beds through thunder and dim light on Days 79–81 and made no move or trade without a complete route and return plan. Trust 90/100 for shared caution.
+# Ashley
+
+Trust: 80/100. Held with the core team at the camp; no new task or route arrived on Day 81.

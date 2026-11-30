@@ -1,3 +1,3 @@
 # Summary
 
-Day 81 began and ended at the secured four-bed camp near -208,63,-160. T.J. held with Justin, Cassie, Carlos, and Ashley through thunder and dim light; health and hunger remained 20/20. A rest/hold intent completed, and no complete ordered route, final safe block, safe return plan, or direct safe task arrived. The team made no move or trade and preserved camp supplies and organization. The camp-holding policy remains in force; the next priority is a complete route or direct authorization rather than improvising movement.
+Day 81 began and ended at the secured camp near -208,63,-160. T.J. held with Justin, Cassie, Carlos, and Ashley during thunder and dim light; health and hunger remained 20/20. No complete route, final safe block, safe return plan, or direct safe task arrived. The team made no move or trade and preserved camp supplies. The camp-holding policy remains in force; the next priority is complete authorization rather than improvised movement.

@@ -1,7 +1,7 @@
 # Beliefs
 
-- The camp at -208,63,-160 has beds and remains a safer holding place than uncertain travel in thunder and dim light.
-- Movement is unsafe without a destination, a complete ordered route, a final safe block, and a safe return plan—or a direct safe task.
-- Health and hunger 20/20 support staying put, but do not justify improvising a trip.
-- The team in the bed cluster consistently treated route completeness and a safe return as prerequisites for movement.
-- Phantoms were visible north and east of camp, so night-threat awareness remains important.
+- The secured camp at -208,63,-160 is a safe hold point while the team waits for complete authorization.
+- Movement requires a complete ordered route, a named final safe block, and a safe return plan, or a directly given safe task.
+- On Day 81, the team remained cohesive through thunder and dim light, with no movement or trade needed.
+- Health and hunger can remain 20/20 while holding camp at night.
+- Cassie, Carlos, Justin, and Ashley consistently reinforced the camp-holding policy.

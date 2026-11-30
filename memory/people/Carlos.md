@@ -1,1 +1,3 @@
-Carlos: held with the camp team on Days 79–81 and asked for a complete dry route, final safe block, and safe return plan. Trust 90/100; he consistently backed safe camp holding.
+# Carlos
+
+Trust: 80/100. One of T.J.'s core camp companions; held camp through Day 81 and relied on clear authorization before movement.
