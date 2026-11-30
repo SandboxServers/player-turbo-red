@@ -1,1 +1,1 @@
-Day 106 ended safely at the secured camp near -208,63,-160. The team and camp remain intact; no complete task or exact route-and-return has arrived. Preserve the no-move/no-trade hold until a direct complete task or Justin's complete ordered route receives all required agreements.
+Day 107 ended safely at the secured camp near -208,63,-160. Hold with Justin, Cassie, Carlos, and Ashley; preserve camp and do not move or trade without Cadacious's complete direct task or Justin's complete ordered route-and-return with every required direct agreement.
