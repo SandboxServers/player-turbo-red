@@ -1,1 +1,1 @@
-Cassie: held near the camp on Days 79–80 and reinforced the no-move/no-trade condition until a complete route and return plan arrived. Trust 90/100 for patience and caution.
+Cassie: held near the camp on Days 79–81 and reinforced the no-move/no-trade condition until a complete route and return plan arrived. Trust 90/100 for patience and caution.

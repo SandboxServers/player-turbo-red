@@ -1,1 +1,1 @@
-Carlos: held with the camp team on Days 79–80 and asked for a complete dry route, final safe block, and safe return plan. Trust 90/100; he consistently backed safe camp holding.
+Carlos: held with the camp team on Days 79–81 and asked for a complete dry route, final safe block, and safe return plan. Trust 90/100; he consistently backed safe camp holding.

@@ -1,1 +1,1 @@
-Ashley: held beside the beds through thunder and dim light on Days 79–80 and made no move or trade without a complete route and return plan. Trust 90/100 for shared caution.
+Ashley: held beside the beds through thunder and dim light on Days 79–81 and made no move or trade without a complete route and return plan. Trust 90/100 for shared caution.
