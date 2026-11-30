@@ -1,1 +1,1 @@
-Held Day 81 safely at the four-bed camp near -208,63,-160. Health and hunger 20/20. The night was clear but dim. No complete route, final safe block, safe return plan, or direct safe task arrived; no movement or trade occurred. Preserve the camp and wait for clear authorization.
+Held through Day 83 at the secured four-bed camp near -208,63,-160. Team stayed together; health and hunger remained 20/20, and no complete route, final safe block, safe return, or direct safe task arrived. No movement or trade occurred.
