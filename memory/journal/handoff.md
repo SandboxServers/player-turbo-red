@@ -1,1 +1,1 @@
-Day 112 ended safely at the bed-cluster camp. Hold camp and team; no move or trade without complete direct authorization and an exact route-and-return.
+Day 113 ended safely at the bed-cluster camp near -188,63,-159. Keep the team together, preserve camp supplies, and move or trade only after a complete direct task or exact team-agreed route-and-return arrives.
