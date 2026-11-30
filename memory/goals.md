@@ -6,4 +6,4 @@
 4. Learn and share safer routes around rain, water, wet ground, glass, drops, phantoms, and night threats.
 5. Consider baseball only after safety and clear authorization.
 
-Day 98 added no new authorization or route; holding at camp remains the safest ranked choice.
+Day 99 added no new authorization or route; holding at camp remains the safest ranked choice.
