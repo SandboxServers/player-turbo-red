@@ -1,3 +1,1 @@
-# Justin
-
-I treat Justin as a trusted teammate. Justin can supply the complete ordered route and safe return that I would need under our agreement. Trust: 100/100. Through Day 88 he remained with the team at camp, and a teammate asked him to provide an exact ordered dry grass/dirt route, final safe block, and safe return requiring direct acceptance from T.J., Justin, Cassie, Carlos, and Ashley.
+Justin continued to hold at the bed cluster and confirmed that he had no exact route, every waypoint, final safe block, or safe return. He said a complete proposal and direct T.J./Cadacious leadership would be needed before a move. Trust: 95/100. Steady on safety and the camp hold.

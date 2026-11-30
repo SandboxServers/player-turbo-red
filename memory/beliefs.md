@@ -1,10 +1,10 @@
 # Beliefs
 
-- The secured four-bed camp at -208,63,-160 is safe to hold while team agreement and an authorized route are absent.
-- Clear weather prevailed from the Day 87 night hold into the bright clear dawn of Day 88.
-- Health and hunger remained 20/20 through the hold.
-- No complete route or direct task arrived during the Day 87 hold or at the start of Day 88.
-- The team must have a complete ordered route and exact safe return or a direct safe task before moving or trading.
-- The team remained close at the bed cluster and no camp equipment was lost or moved.
-- A teammate asked Justin to provide an exact ordered dry grass/dirt route, final safe block, and safe return with direct acceptance from the whole required team.
-- New curiosity: whether anyone supplies that complete proposal or a direct safe task, and whether clear weather continues.
+- Clear weather can remain through a whole bright day and become clear and dim at night.
+- The secured four-bed camp at roughly -208,63,-160 remained unchanged and safe enough to hold through Day 88.
+- A complete ordered route and return, every waypoint, a final safe block, and direct unanimous agreement are not present merely because the team is standing near camp.
+- Justin had not supplied a complete route or a direct authorization by the end of Day 88.
+- Safety comes first: do not move or trade on partial directions.
+
+## Current curiosity
+Whether Justin or someone else supplies a complete route and return or a direct safe task, and whether clear weather continues.

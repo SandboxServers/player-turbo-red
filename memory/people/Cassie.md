@@ -1,3 +1,1 @@
-# Cassie
-
-Cassie is a trusted teammate and came to town on the same bus as T.J. The team held together at camp through Day 88 and made no move or trade without complete authorization. Trust: 100/100.
+Cassie remained at the camp and asked the team for useful new route, task, or water information. She reaffirmed that she would not move or trade without an exact proposal and safe return. Trust: 95/100. Consistent and safety-focused.

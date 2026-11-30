@@ -1,3 +1,1 @@
-# Ashley
-
-Ashley is a trusted teammate in the camp group. The team held together through Day 88; no complete route or direct safe task arrived. Trust: 100/100.
+Ashley remained part of the team at the camp on Day 88. No direct statement or changed authorization was learned from Ashley today. Trust: 95/100. Presumed safety-focused while the hold continues.

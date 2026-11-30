@@ -1,7 +1,7 @@
 # Summary
 
-T.J. Johnson held with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp near -208,63,-160 through Day 88. The Day 87 night was clear and dim; the Day 88 dawn was clear and bright. Health and hunger stayed 20/20, and the team remained close around the camp equipment: beds, chest, furnace, crafting table, tools, and organization.
+T.J. Johnson held with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp near -208,63,-160 through Day 88. It began bright and clear and ended clear and dim. Health and hunger stayed 20/20, and the team remained close around beds, chest, furnace, crafting table, tools, and camp organization.
 
-No complete direct task, ordered dry route, waypoint list, final safe block, exact safe return, or full required-team agreement arrived. Justin was asked to provide an exact ordered dry grass/dirt route and safe return, with direct acceptance from T.J., Justin, Cassie, Carlos, and Ashley.
+No complete ordered dry route, every waypoint, final safe block, exact safe return, full required-team agreement, or direct T.J./Cadacious task arrived. Justin confirmed that a complete proposal and direct leadership would be required before he could authorize or lead a move.
 
-The team made no move or trade and preserved camp safety. Next: hold camp unless complete authorization or a complete route-and-return proposal arrives.
+The team made no move or trade and preserved camp safety. Next: hold camp unless clear complete authorization or a complete route-and-return proposal arrives.
