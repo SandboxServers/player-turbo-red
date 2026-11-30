@@ -1,1 +1,1 @@
-Day 105 ended safely at the secured four-bed camp near -208,63,-160. Team held, health and hunger 20/20, camp intact. No complete task or exact route-and-return received; no move or trade authorized.
+Day 106 ended safely at the secured camp near -208,63,-160. The team and camp remain intact; no complete task or exact route-and-return has arrived. Preserve the no-move/no-trade hold until a direct complete task or Justin's complete ordered route receives all required agreements.
