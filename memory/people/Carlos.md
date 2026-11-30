@@ -1,1 +1,1 @@
-Carlos remained close at the four-bed camp and held for a complete dry route and safe return or direct T.J./Cadacious task. Trust: 95/100. Reliable and cautious.
+Carlos remained close at the four-bed camp through Day 88 and held for a complete dry route and safe return or direct T.J./Cadacious task. Trust: 95/100. Reliable and cautious.

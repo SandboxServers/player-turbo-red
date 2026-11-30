@@ -1,1 +1,1 @@
-Ashley remained part of the team at the camp on Day 88. No direct statement or changed authorization was learned from Ashley today. Trust: 95/100. Presumed safety-focused while the hold continues.
+Ashley remained with the team beside the bed cluster through Day 88. No direct statement or changed authorization was learned from Ashley; she held without moving or trading. Trust: 95/100. Presumed safety-focused while the hold continues.

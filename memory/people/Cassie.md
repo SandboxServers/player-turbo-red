@@ -1,1 +1,1 @@
-Cassie remained at the camp and asked the team for useful new route, task, or water information. She reaffirmed that she would not move or trade without an exact proposal and safe return. Trust: 95/100. Consistent and safety-focused.
+Cassie remained at camp through Day 88 and repeatedly asked for useful route, task, or water information. She reaffirmed that she would not move or trade without an exact proposal and safe return. Trust: 95/100. Consistent and safety-focused.
