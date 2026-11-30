@@ -1,1 +1,3 @@
-Cassie: held with the team at the four-bed camp on Day 86 and asked whether anyone had learned anything useful. Trust 75/100: calm and aligned on requiring a complete route/return or direct safe task before movement or trade.
+# Cassie
+
+Cassie is a trusted teammate and came to town on the same bus as T.J. We held together at camp on Day 86. She makes no move or trade without a complete route/return or direct safe task. Trust: 100/100.

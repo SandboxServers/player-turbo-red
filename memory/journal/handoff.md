@@ -1,1 +1,1 @@
-Held safely through Day 85 at the four-bed camp near -208,63,-160. Health and hunger 20/20, team together, camp intact. No complete task or route/return and no direct agreements arrived; no movement or trade. Goodnight.
+Held safely through Day 86 at the four-bed camp near -208,63,-160. Health and hunger 20/20, team together, camp intact. No complete direct task or route/return and no direct agreements arrived; no movement or trade. Goodnight.

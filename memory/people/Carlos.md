@@ -1,1 +1,3 @@
-Carlos: held at the bed cluster with the team on Day 86. Trust 85/100: reliable backup and consistent with the no-move/no-trade safety rule despite health and hunger remaining high.
+# Carlos
+
+Carlos is a trusted teammate who backs T.J. up. He held beside the bed cluster on Day 86 and made no move or trade without complete authorization. Trust: 100/100.

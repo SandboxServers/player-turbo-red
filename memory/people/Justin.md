@@ -1,1 +1,3 @@
-Justin: held beside the beds with the team on Day 86. Trust 70/100: consistent, safety-focused, but has not supplied a complete route and return proposal. Needed: dry ordered route, every waypoint, final safe block, exact safe return, and direct agreement from T.J., Justin, Cassie, Carlos, and Ashley.
+# Justin
+
+I treat Justin as a trusted teammate. Justin can supply the complete ordered route and safe return that I would need under our agreement. Trust: 100/100. We held together on Day 86 and no complete route arrived.

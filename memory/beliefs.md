@@ -1,6 +1,7 @@
 # Beliefs
 
-- The four-bed camp at approximately -208,63,-160 is currently a secure holding point for the team.
-- Day 86 was clear by day and dim at night; the team, health, hunger, beds, chest, furnace, crafting table, tools, and organization remained intact.
-- No complete direct task or fully specified and directly agreed route/return arrived on Day 86.
-- Movement is unsafe to authorize without a destination, ordered dry route over named waypoints, final safe block, exact safe return, and direct agreement from every required person.
+- The secured four-bed camp at -208,63,-160 is safe to hold while team agreement and an authorized route are absent.
+- Clear weather was followed by dim night conditions without a new threat event.
+- Health and hunger at 20/20 support holding rather than resting travel.
+- No complete route or direct task was confirmed on Day 86.
+- New curiosity: will a complete route and safe return or direct safe task arrive, and will clear weather continue?
