@@ -1,1 +1,1 @@
-Day 83 held at the secured four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, and Ashley nearby. Health and hunger 20/20. Rain and dim night; no complete route, final safe block, safe return, or direct safe task arrived. No movement or trade. Hold the team together until clear authorization.
+Held Day 83 at -208,63,-160 with Justin, Cassie, Carlos, and Ashley. Health and hunger 20/20; no complete route or direct safe task arrived. No movement or trade. Phantom seen southeast, but no damage.
