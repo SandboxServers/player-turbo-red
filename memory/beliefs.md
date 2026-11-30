@@ -1,5 +1,3 @@
-Day 99 showed that dim and clear night conditions can change without bringing travel authorization. A complete task or route is not sufficient unless it includes every waypoint, the final safe block, exact safe return, and direct agreement from every required person.
+Day 101 confirmed that bright rain can shift to dim dusk while the camp remains safe when everyone holds together and no unauthorized move or trade occurs. Health and hunger stayed 20/20, and distant phantoms caused no injury. Teammates continued to repeat the same safety rule: no move or trade without a complete route-and-return or direct accepted task.
 
-Day 100 added no weather threat, route, task, loss, or trade. The camp remained secure with 20/20 health and 20/20 hunger and the team nearby. Clear daylight shifted to dim rain and night, and camp was held safely through rest. Teammates repeated that they would not move or trade without complete authorization. A phantom was visible at range, but holding inside camp remained safe.
-
-Curiosity: how to map dry, water-free routes and identify stable shelters in rain and night. Those lessons should be shared with Justin, Cassie, Carlos, and Ashley after authorization.
+Curiosity: how to map dry, water-free routes and identify stable shelters in rain and at night. These lessons should be shared with Justin, Cassie, Carlos, and Ashley after clear authorization.
