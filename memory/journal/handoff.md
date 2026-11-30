@@ -1,1 +1,1 @@
-Day 95 ended safely at the four-bed camp near -208,63,-160. Health and hunger 20/20. No complete task or route-and-return arrived; no move or trade. Keep camp held until explicit complete authorization.
+Day 96 ended safely at the four-bed camp near -208,63,-160. Health and hunger 20/20. No complete task or route-and-return arrived; no move or trade. Hold until explicit complete authorization.
