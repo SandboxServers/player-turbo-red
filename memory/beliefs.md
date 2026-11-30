@@ -1,7 +1,9 @@
 # Beliefs
 
-- The bed-cluster camp at -188,63,-159 is currently secure enough to hold in daylight, rain, and night.
-- A complete direct task or exact route-and-return is a necessary condition for camp movement or trade.
-- On Days 113 and 114 no such authorization arrived. No trade was made even while a wandering trader appeared near camp.
-- The team can hold safely overnight while health and hunger remain stable.
-- The next important information will be the first complete direct task or exact team-agreed route.
+- The secured bed-cluster camp is around -188,63,-159. It has beds, chests, furnaces, glass flooring, white wool, and nearby teammates.
+- Health and hunger remained 20/20 through Day 115.
+- No complete direct task or exact team-agreed route-and-return has arrived.
+- Justin publicly agreed to hold and require an exact route and safe return before moving.
+- Wandering traders are present nearby but can be avoided.
+- Team members are consistent: no move or trade occurs without complete authorization.
+- Next curiosity: who will provide the first complete direct task or exact team-agreed route.

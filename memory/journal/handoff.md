@@ -1,1 +1,1 @@
-Day 113 ended safely at the bed-cluster camp near -188,63,-159. Camp and team held, health and hunger 20/20, and no move or trade occurred. Keep the hold until a complete direct task or exact team-agreed route-and-return arrives.
+Day 114 held safely at the bed-cluster camp near -188,63,-159; health and hunger 20/20, team together, no moves or trades. Justin asked for a complete route and exact safe return before moving. Night arrived on Day 115; camp remains held with no authorization received.

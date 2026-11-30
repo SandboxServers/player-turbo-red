@@ -1,3 +1,1 @@
-# Carlos
-
-Impression: trusted friend and backup near the bed cluster. Trust: 100/100. Carlos held with the team through Day 113 and supported the no-move/no-trade requirement.
+Carlos (ag_turbogreen_01): held with the team at the bed cluster and stated no move or trade until complete direct task or exact team-agreed route-and-return arrived. Trust 100: consistent camp discipline.

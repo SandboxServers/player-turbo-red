@@ -1,3 +1,1 @@
-# Cassie
-
-Impression: trusted friend and fellow team member at the secured bed cluster. Trust: 100/100. Cassie held with the team through Day 113 and supported the no-move/no-trade requirement.
+Cassie (ag_turbopink_01): held at the bed cluster and stated that no move or trade would occur without complete authorization and an exact safe return. Trust 100: consistent camp discipline.

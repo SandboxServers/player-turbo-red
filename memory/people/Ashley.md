@@ -1,3 +1,1 @@
-# Ashley
-
-Impression: trusted friend and team member at the secured bed cluster. Trust: 100/100. Ashley held with the team through Day 113 and supported the no-move/no-trade requirement.
+Ashley (ag_turboyelo_01): held at the bed cluster through the night and stated the trader was being avoided. Trust 100: consistent camp discipline.
