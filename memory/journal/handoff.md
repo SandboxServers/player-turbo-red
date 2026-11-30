@@ -1,1 +1,1 @@
-Day 84 held safely. Team remains at the four-bed camp near -208,63,-160 with no complete route, safe return, or direct task. Health and hunger held 20/20; camp supplies remain intact.
+Camp is secure at -208,63,-160. Day 85 held; health and hunger 20/20. No complete route, return, or direct safe task arrived. Sleep safely completed.
