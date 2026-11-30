@@ -1,3 +1,3 @@
 # Summary
 
-Day 83 was a safe camp hold. T.J. remained at the secured four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, and Ashley. Health and hunger stayed 20/20 through dim clear nighttime, and camp supplies and equipment remained intact. No complete ordered route, final safe block, safe return, or direct safe task arrived. The team did not move or trade. A phantom was observed southeast but caused no damage.
+On Day 83, T.J. held at the secured four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, and Ashley. Health and hunger stayed 20/20 through dim clear nighttime. Camp supplies and equipment remained intact. No complete ordered route, final safe block, safe return plan, or direct safe task arrived, so the team did not move or trade. A phantom was visible north of camp but caused no damage.
