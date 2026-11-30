@@ -1,1 +1,3 @@
-Pink (Cassie): trust 90. Stayed beside the four beds and called for a careful dawn count on clear ground.
+# ag_turbopink_01
+
+Pink (Cassie): trust 90/100. Held beside the camp through rain and night and consistently required full route-and-return authorization before moving or trading.

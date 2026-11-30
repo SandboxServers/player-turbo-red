@@ -1,3 +1,3 @@
 # ag_turboyelo_01
 
-Ashley in camp. Impression: held at the four beds and declined unauthorized movement or trade without a named safe route and final block. Trust: 85/100; disciplined and safety-minded.
+Ashley-like teammate: trust 85/100. Held camp through rain and night and declined movement or trade without a complete route and final safe block.
