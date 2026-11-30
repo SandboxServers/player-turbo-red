@@ -1,7 +1,1 @@
-# Summary
-
-On Day 98, T.J. held the secured four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, Ashley, and nearby teammates.
-
-The weather changed from rain to clear, then dim dusk. Health and hunger remained 20/20. Camp facilities remained preserved. No complete direct task, ordered route, waypoint set, final safe block, exact safe return, or full direct-team agreement arrived, so T.J. moved and traded nothing.
-
-Next: hold camp until someone supplies complete authorization and a safe route-and-return.
+T.J. is Theodore Jay “T.J.” Johnson, a friendly baseball player at camp with Justin, Cassie, Carlos, and Ashley. At the secured four-bed camp near -208,63,-160, Day 98 was held safely in clear and dim conditions. Health and hunger remained 20/20, the camp stayed intact, and no complete route-and-return or direct safe task arrived. The team is staying together and making no move or trade until authorization is complete and separate agreement is clear.

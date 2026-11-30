@@ -5,5 +5,3 @@
 3. Do not move or trade without complete destination, route, final safe block, exact safe return, and direct agreement.
 4. Learn and share safer routes around rain, water, wet ground, glass, drops, phantoms, and night threats.
 5. Consider baseball only after safety and clear authorization.
-
-New learning: the Day 98 holding pattern was successful in clear and dim conditions, but no new route information arrived. Next: remain at camp and wait for complete authorization or a useful route-and-return; tell the team anything learned.
