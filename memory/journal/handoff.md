@@ -1,1 +1,1 @@
-Day 103 closed safely at the secured four-bed camp near -208,63,-160. Team held, health and hunger 20/20, camp intact, no complete task or route-and-return received, no move or trade authorized.
+Day 105 ended safely at the secured four-bed camp near -208,63,-160. Team held, health and hunger 20/20, camp intact. No complete task or exact route-and-return received; no move or trade authorized.
