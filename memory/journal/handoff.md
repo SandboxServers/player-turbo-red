@@ -1,1 +1,1 @@
-Held at the four-bed camp near -208,63,-160 through Day 93 at daybreak. Team stayed together; clear weather, health/hunger 20/20. No complete route-and-return or direct T.J./Cadacious task arrived, so no move or trade. Camp equipment remained at the cluster. Next waking: hold unless complete authorization arrives.
+Ended Day 95 at the four-bed camp near -208,63,-160 with Justin, Cassie, Carlos, and Ashley. Held safely through clear night; health and hunger 20/20. No complete task or route-and-return and no direct required-team agreement arrived, so there was no move or trade.

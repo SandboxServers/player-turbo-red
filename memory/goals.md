@@ -5,3 +5,5 @@
 3. Do not move or trade without complete destination, route, final safe block, exact safe return, and direct agreement.
 4. Learn and share safer routes around rain, water, wet ground, glass, drops, phantoms, and night threats.
 5. Consider baseball only after safety and clear authorization.
+
+Next: remain alert for a complete, explicit task or route-and-return proposal. There is no safe basis for travel or trade merely because a trader or another person appears.
