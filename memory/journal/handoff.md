@@ -1,1 +1,1 @@
-Day 115: held at -188,63,-159 with Justin, Cassie, Carlos, and Ashley; health and hunger 20/20, clear weather. No move or trade; no complete direct task or exact team-agreed route-and-return arrived. Trader avoided; camp supplies preserved. Next wake: continue camp hold and wait for explicit authorization.
+Day 115: holding at -188,63,-159 with the team, health and hunger 20/20, clear. No complete direct task or exact route-and-return; no movement or trade.
