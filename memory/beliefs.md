@@ -1,8 +1,1 @@
-# Beliefs
-
-- The camp at -208,63,-160 is a known secure four-bed holding point with beds, chest, bread-bearing provisions, tools, furnace, and crafting table nearby.
-- Holding together is currently safer than movement: no complete dry route and return or direct safe task has arrived.
-- Only a complete ordered route with direct agreement from every required person, or a direct complete safe task from Cadacious/T.J., may authorize movement.
-- Glass, nearby water, rain, wet ground, drops, phantoms, and night threats make unplanned movement unsafe.
-- Day 84 reinforced the shared no-movement/no-trade rule through thunder and dim night; health and hunger stayed 20/20 and camp organization remained intact.
-- The team is curious about a named, dry grass/dirt route to a final safe block with a safe return, but no such route has yet arrived.
+The camp at -208,63,-160 remains secured enough for the team to hold together through thunder and dim night. The team has no complete ordered route or direct safe task, so movement and trade are not authorized. Health and hunger were 20/20 at the end of the waking. South, north, east, west, and underwater-adjacent areas contain water or wet conditions, so route planning must stay dry and include a named final safe block plus return.

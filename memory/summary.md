@@ -1,3 +1,1 @@
-# Summary
-
-On Day 84, T.J. held with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp near -208,63,-160. Health and hunger stayed 20/20 through thunder, rain, glass-surrounded camp, nearby water, and dim night conditions. No complete ordered route, final safe block, safe return, or direct Cadacious task arrived. The team made no movement or trade and kept the camp supplies and organization intact.
+T.J. Johnson held safely with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp near -208,63,-160 on Day 84. The camp remained dim and thunderous; the team stayed in place through the night and rested. Health and hunger remained 20/20. No complete route, final safe block, safe return, direct task, movement agreement, or trade proposal arrived. Camp supplies and organization remain intact.
