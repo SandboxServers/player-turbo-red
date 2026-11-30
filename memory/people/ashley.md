@@ -1,0 +1,1 @@
+Ashley is a camp teammate. Trust: 80/100. She held safely with the team on Day 84.

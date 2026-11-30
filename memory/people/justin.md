@@ -1,0 +1,1 @@
+Justin is a camp teammate associated with proposing and supplying an ordered dry route and safe return. Trust: 70/100. No complete route or separate direct agreement arrived on Day 84.

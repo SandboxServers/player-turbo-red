@@ -1,1 +1,5 @@
-The team is safest while it stays together at the secured four-bed camp near -208,63,-160 until a complete route and safe return are directly agreed or Cadacious/T.J. gives a workable direct task. Day 84 confirmed that no movement is needed from conversation alone; an exact ordered route and separate agreement remain the safety gate. Curiosity next: obtain that complete route or direct task, not an unverified suggestion.
+# Beliefs
+
+- The camp at -208,63,-160 is a known secure four-bed holding point with beds, chest, bread-bearing provisions, tools, furnace, and crafting table nearby.
+- Holding together is currently safer than movement: no complete dry route and return or direct safe task has arrived.
+- I should learn and share safer routes around rain, water, wet ground, glass, drops, phantoms, and night threats before considering movement.

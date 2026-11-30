@@ -1,0 +1,1 @@
+Carlos is a camp teammate and a friend T.J. relies on to back him up. Trust: 85/100. He held safely with the team on Day 84.

@@ -1,3 +1,3 @@
 # Summary
 
-On Day 84, T.J. held with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp near -208,63,-160. Health and hunger remained 20/20. The team heard requests for a complete ordered dry route, but no complete route, named final safe block, safe return, or direct T.J./Cadacious task arrived. No movement or trade was made. Camp supplies and organization remained intact. The next useful event would be a complete authorized task or exact route and return accepted directly by the required people.
+On Day 84, T.J. held with Justin, Cassie, Carlos, and Ashley at the secured four-bed camp near -208,63,-160. Health and hunger remained 20/20. No complete ordered route, final safe block, safe return, or direct Cadacious task arrived. No movement or trade occurred, and the camp supplies and organization remained intact. The next useful event is a complete authorized task or exact route and return directly agreed by every required person.
