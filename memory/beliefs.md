@@ -1,3 +1,5 @@
-Day 102 confirmed again that holding at the secured camp keeps the team together and preserves health, hunger, and camp equipment. No complete direct task or ordered route with exact safe return arrived, so no movement or trade was justified.
+# Beliefs
 
-The camp has been safe across daylight and night so far. Curiosity: learn dry, water-free routes and stable night shelters. Share useful findings with Justin, Cassie, Carlos, and Ashley only after safety and clear authorization.
+- Holding the secured four-bed camp can preserve health, team cohesion, and supplies while authorization is incomplete.
+- A move or trade requires a complete destination, ordered route with every waypoint, final safe block, exact safe return, and direct agreement from every required person.
+- Night threats are reduced while remaining sheltered and together; continue to learn safer routes around rain, water, wet ground, glass, drops, phantoms, and night hazards.
