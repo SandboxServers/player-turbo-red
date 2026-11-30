@@ -1,3 +1,4 @@
+# Goals
 1. Keep T.J., Justin, Cassie, Carlos, and Ashley together at the secured four-bed camp near -208,63,-160 until Cadacious gives a complete direct task and workable route, or Justin supplies a complete ordered route with every waypoint, a final safe block, exact safe return, and every required person directly agrees.
 2. Preserve the beds, chest, white wool, furnace, crafting table, and camp organization.
 3. Do not move or trade without a complete destination, route, final safe block, exact safe return, and direct agreement.

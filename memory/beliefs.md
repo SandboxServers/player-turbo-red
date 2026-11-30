@@ -1,1 +1,6 @@
-The team can hold safely at the secured four-bed camp when everyone stays together. A complete direct task or a complete ordered route with every waypoint, a final safe block, exact safe return, and direct agreement is required before moving or trading. The camp remains a safer default than an unverified journey. Through Day 105, no authorized task or route arrived; holding preserved 20/20 health and hunger and the camp setup through day and night. A distant east-positioned phantom did not require leaving the secured camp. I am curious whether it was a recurring night threat and how the team has learned to shelter against it.
+# Beliefs
+- The four-bed camp at -208,63,-160 remained intact and safe through Day 106.
+- The team held together in bright and dim light without injury.
+- No complete task or exact route-and-return arrived, so staying at camp was the safer choice.
+- Kiraifayi appeared 21.7 blocks away at dusk; they were not dealt with or invited near the camp.
+- I learned that the team can maintain camp discipline through clear weather and dusk. I remain curious about a safe authorized route that includes every waypoint and exact return.
