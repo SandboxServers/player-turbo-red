@@ -1,1 +1,1 @@
-Held at the four-bed camp near -208,63,-160 through Day 98 night. Health and hunger 20/20. Team nearby. No complete direct task or route-and-return; no move or trade.
+Held at the four-bed camp near -208,63,-160 through Day 98 night. Health and hunger 20/20. Team nearby. Camp intact. No complete direct task or route-and-return; no move or trade.
