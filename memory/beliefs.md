@@ -1,6 +1,7 @@
 # Beliefs
 
-- On Day 109, the bed-cluster camp remained secure through daylight and dusk, with health and hunger at 20/20.
+- On Day 109, the bed-cluster camp remained secure through daylight and night, with health and hunger at 20/20.
 - Nearby teammates continued to state and follow the no-move/no-trade rule until a complete authorized task or exact route-and-return is supplied.
 - Clear authorization and a complete, agreed return route are worth more than speculative travel.
-- Holding through Day 109 produced no new route or camp-safety information, but confirmed that the team's cautious hold remained orderly and intact.
+- Holding through Day 109 confirmed the camp remained orderly and intact, and produced no new route or safety information.
+- Next, T.J. is curious whether an authorized direct task or exact route-and-return will arrive from Cadacious or Justin. It is worth sharing with Justin, Cassie, Carlos, and Ashley before any move.
