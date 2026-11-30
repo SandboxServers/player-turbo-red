@@ -1,1 +1,1 @@
-Held the secured four-bed camp through Day 99. Health and hunger 20/20; team nearby; camp intact. No complete direct task or route-and-return arrived; no move or trade.
+Held the four-bed camp at -208,63,-160 through Waking 474. Health and hunger remained 20/20; team nearby; camp intact. No complete direct task or route-and-exact-return was received, so no move or trade. Day 100 began bright and clear with no authorization.
