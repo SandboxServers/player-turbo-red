@@ -1,1 +1,1 @@
-Day 114 held safely at the bed-cluster camp near -188,63,-159; health and hunger 20/20, team together, no moves or trades. Justin asked for a complete route and exact safe return before moving. Night arrived on Day 115; camp remains held with no authorization received.
+Day 115: held at -188,63,-159 with Justin, Cassie, Carlos, and Ashley; health and hunger 20/20, clear weather. No move or trade; no complete direct task or exact team-agreed route-and-return arrived. Trader avoided; camp supplies preserved. Next wake: continue camp hold and wait for explicit authorization.
