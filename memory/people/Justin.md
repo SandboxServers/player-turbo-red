@@ -1,1 +1,1 @@
-Justin: held near the camp on Day 79 and repeatedly favored waiting for a complete safe route. Potential route authority. Trust 85/100 because he emphasized dry-ground routing and safe return planning.
+Justin: held near the camp on Days 79–80 and favored waiting for a complete safe route. He is a potential route authority for an ordered dry path, final safe block, and safe return. Trust 85/100.

@@ -1,5 +1,5 @@
-- The secured four-bed camp at -208,63,-160 remained safe on Days 79–80.
-- Thunder, rain, dim light, and dusk do not require movement when health and hunger are steady.
+- The secured camp at -208,63,-160 remained safe on Days 79–80.
+- Thunder, rain, dim light, dusk, and night do not require movement when health and hunger are steady.
 - A complete safe route must include an ordered dry-ground path, a final safe block, and a safe return plan.
 - No direct safe task or complete route arrived on Day 80; waiting at camp was the safer choice.
 - Camp companions consistently reinforced the no-move/no-trade rule until authorization is complete.

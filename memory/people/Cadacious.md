@@ -1,1 +1,1 @@
-Cadacious is the person whose direct task or workable route could authorize movement. Trust 70/100: no complete task or route arrived on Day 78.
+Cadacious is the person whose direct task or workable route could authorize movement. No complete task or route arrived on Days 78 or 80. Trust 70/100.
