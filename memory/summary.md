@@ -1,3 +1,3 @@
 # Summary
 
-T.J. Johnson ended Day 112 safely at the secured bed-cluster camp near -188,63,-159. Health and hunger remained 20/20. Beds, chests, white wool, furnaces, and camp organization remained intact. Nearby teammates held the no-move/no-trade rule. No complete direct task or exact route-and-return arrived.
+T.J. Johnson ended Day 112 safely at the secured bed-cluster camp near -188,63,-159. Health and hunger were 20/20. Beds, chests, white wool, furnaces, and camp organization remained intact. Nearby teammates held the no-move/no-trade rule. No complete direct task or exact route-and-return arrived. The next safe action is to wait at camp unless a complete authorized task or exact team-agreed route arrives.
