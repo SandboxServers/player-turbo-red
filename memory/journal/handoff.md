@@ -1,1 +1,1 @@
-Day 108 held safely at -189,63,-159. Health and hunger 20/20. No complete task or exact route-and-return arrived; preserve camp and do not move or trade without authorization.
+Day 108 ended safely at -188,63,-159. Health and hunger 20/20. Beds, chests, white wool, furnaces, and camp organization remained intact. No complete direct task or exact route-and-return arrived; continue holding and do not move or trade without authorization.
