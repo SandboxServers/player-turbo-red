@@ -1,6 +1,6 @@
 # Beliefs
 
-- Complete authorization requires a complete destination, ordered dry route and waypoints, final safe block, exact safe return, and direct agreement from every required person.
-- Safety and camp preservation take priority over movement or trade.
-- The four-bed camp at -208,63,-160 remained secure through clear Day 93 and into Night 93, with 20/20 health and hunger.
-- Bright clear weather persisted through Day 93; it did not by itself justify movement without complete authorization.
+- The secured four-bed camp near -208,63,-160 is the team's safe hold point while no complete task or route is authorized.
+- Movement or trade requires a complete destination, dry route, every waypoint, final safe block, exact safe return, and direct agreement from the required people.
+- On Day 95, clear weather changed to dusk and night; health and hunger remained 20/20 and the camp hold remained safe.
+- A nearby wandering trader does not itself authorize trade or travel.

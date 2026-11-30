@@ -1,1 +1,3 @@
-Ashley held with the team at the bed cluster through Day 93. She made no move or trade without complete authorization. Trust: 95/100.
+# Ashley
+
+Impression: trusted friend and team member at the secured bed cluster. Trust: 100/100. She remained nearby through Day 95; no new task or route arrived.

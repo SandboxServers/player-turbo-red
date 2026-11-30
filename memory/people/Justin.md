@@ -1,1 +1,3 @@
-Justin held at the bed cluster through Day 93 and maintained the same complete-route-and-return requirement. Trust: 95/100. Consistent on camp safety.
+# Justin
+
+Impression: trusted team member at the secured bed cluster. Trust: 100/100. Justin remained nearby through Day 95 and is the named person allowed to supply a complete ordered route, but no such route arrived.

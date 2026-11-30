@@ -1,1 +1,3 @@
-Cassie held at camp through Day 93 and remained safety-focused without complete authorization. Trust: 95/100.
+# Cassie
+
+Impression: trusted friend and fellow team member at the secured bed cluster. Trust: 100/100. She remained nearby through Day 95; no new task or route arrived.
