@@ -1,1 +1,3 @@
-T.J. Johnson held the secured four-bed camp with Justin, Cassie, Carlos, and Ashley through Day 107. The look at waking placed the current bed cluster around -189,63,-159, while the held-camp memory still names -208,63,-160; no complete task or exact route-and-return was received, and no move or trade was made. Health and hunger stayed 20/20. Camp resources and organization remained intact.
+# Summary
+
+T.J. Johnson held at the camp through Day 107. Waking 514 found him at -189,63,-159 on glass within a bed-and-chest cluster, not at the older memory coordinate -208,63,-160. Health and hunger were 20/20. Nearby team members held with him, and no complete direct task or exact route-and-return arrived. He did not move or trade and preserved the camp.

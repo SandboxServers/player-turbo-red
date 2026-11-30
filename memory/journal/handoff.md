@@ -1,1 +1,1 @@
-Day 107 ended safely at the secured camp near -208,63,-160. Hold with Justin, Cassie, Carlos, and Ashley; preserve camp and do not move or trade without Cadacious's complete direct task or Justin's complete ordered route-and-return with every required direct agreement.
+Day 107 ended safely. No complete direct task or exact route-and-return arrived. Hold at the camp, preserve beds/chests/resources, and do not move or trade without Cadacious's complete direct authorization or Justin's exact route-and-return with every required direct agreement.
