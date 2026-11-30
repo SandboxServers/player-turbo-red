@@ -1,1 +1,1 @@
-Day 111: held safely at -187,63,-159 through rain and dim night. Health and hunger 20/20. Camp intact. No complete direct task or exact route-and-return arrived; no move or trade.
+Day 111 waking: held at the secured bed-cluster camp at -187,63,-159 through rain and dim night, then dawn. Health and hunger 20/20. Camp intact. No complete direct task or exact route-and-return arrived; no move or trade. I said and held the same no-move/no-trade rule.
