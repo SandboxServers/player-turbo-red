@@ -1,1 +1,1 @@
-Camp is secure at -208,63,-160. Day 85 held; health and hunger 20/20. No complete route, return, or direct safe task arrived. Sleep safely completed.
+Held the four-bed camp at -208,63,-160 through Day 85. Health and hunger 20/20, team together, camp intact. No complete ordered route, final safe block, safe return, or direct safe task arrived; no movement or trade. Sleeping safely at night.
