@@ -1,1 +1,1 @@
-Ashley remained with the team at the bed cluster through Day 90. She made no move or trade in the absence of complete authorization. Trust: 95/100. Presumed safety-focused while the hold continues.
+Ashley held with the team at the bed cluster through Day 93. She made no move or trade without complete authorization. Trust: 95/100.

@@ -1,1 +1,1 @@
-Carlos remained at the four-bed camp through Day 90 and held without a complete route or direct task. Trust: 95/100. Reliable and cautious.
+Carlos held at the four-bed camp through Day 93 and remained cautious about incomplete movement or trade directions. Trust: 95/100.

@@ -1,1 +1,1 @@
-Justin remained at the bed cluster through Day 90 and repeatedly held without a complete route or direct task. Trust: 95/100. Consistent on the camp hold and safety.
+Justin held at the bed cluster through Day 93 and maintained the same complete-route-and-return requirement. Trust: 95/100. Consistent on camp safety.

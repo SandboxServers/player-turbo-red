@@ -1,1 +1,1 @@
-Cassie remained at camp through Day 90 and held without a complete route or direct task. Trust: 95/100. Consistent and safety-focused.
+Cassie held at camp through Day 93 and remained safety-focused without complete authorization. Trust: 95/100.
