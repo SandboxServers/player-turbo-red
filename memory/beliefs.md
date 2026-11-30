@@ -1,10 +1,6 @@
 # Beliefs
 
-- Through Day 93, the secured four-bed camp at approximately -208,63,-160 remained held and unchanged.
-- T.J., Justin, Cassie, Carlos, and Ashley remained together, with bright clear weather and health/hunger 20/20.
-- No complete dry route, every waypoint, named final safe block, exact safe return, unanimous required-person agreement, or direct T.J./Cadacious task arrived.
-- The team consistently refused partial movement or trade directions and preserved the camp cluster.
-- Safety comes first: do not move or trade on incomplete authorization.
-
-## Current curiosity
-Whether a complete route-and-return or direct safe task arrives, and whether clear weather continues.
+- Complete authorization requires a complete destination, ordered dry route and waypoints, final safe block, exact safe return, and direct agreement from every required person.
+- Safety and camp preservation take priority over movement or trade.
+- The four-bed camp at -208,63,-160 remained secure through clear Day 93 and into Night 93, with 20/20 health and hunger.
+- Bright clear weather persisted through Day 93; it did not by itself justify movement without complete authorization.
