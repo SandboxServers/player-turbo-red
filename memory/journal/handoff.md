@@ -1,1 +1,1 @@
-Held Day 83 at -208,63,-160 with Justin, Cassie, Carlos, and Ashley. Health and hunger 20/20; no complete route or direct safe task arrived. No movement or trade. Phantom seen southeast, but no damage.
+Day 84 reflected safely. Team remains at the four-bed camp near -208,63,-160 with no complete route, safe return, or direct task. Health and hunger held 20/20; camp supplies remain intact.
