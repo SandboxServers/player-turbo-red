@@ -1,1 +1,1 @@
-Day 87 held safely at the four-bed camp near -208,63,-160. Health and hunger 20/20. No complete route or direct task arrived; no move or trade. Clear weather persisted. Hold for complete authorization and safe return.
+Day 87 held at the four-bed camp near -208,63,-160. Clear night; health and hunger 20/20; the camp team was close. No complete route, waypoint list, final safe block, safe return, or direct task arrived. No move or trade.
