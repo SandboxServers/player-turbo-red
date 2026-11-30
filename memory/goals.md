@@ -7,4 +7,4 @@
 5. Consider baseball only after safety and clear authorization.
 
 ## Current curiosity
-Whether anyone learns a complete safe task or route and return, and whether the clear weather continues.
+Whether anyone learns a complete safe task or route and return, and whether clear weather continues.

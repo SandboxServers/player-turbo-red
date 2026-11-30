@@ -1,1 +1,1 @@
-Held safely through Day 87 dawn at the four-bed camp near -208,63,-160. Health and hunger 20/20; team together; camp intact. Clear weather. No complete direct task or ordered route and safe return, and no direct required agreements arrived. Made no move or trade.
+Day 87 held safely at the four-bed camp near -208,63,-160. Health and hunger 20/20. No complete route or direct task arrived; no move or trade. Clear weather persisted. Hold for complete authorization and safe return.
