@@ -1,6 +1,1 @@
-# Beliefs
-
-- The secured four-bed camp near -208,63,-160 remains our safe holding point while no complete task or exact route-and-return exists.
-- The team is safer staying together and refusing unverified movement or trade.
-- Dusk reduces light and can bring night threats; holding at the secured camp is preferable while authorization is incomplete.
-- Camp supplies remained intact: beds, chest, white wool, furnace, crafting table, and organization.
+The team can hold safely at the secured four-bed camp when everyone stays together. A complete direct task or a complete route with every waypoint, a final safe block, exact safe return, and direct agreement is required before moving or trading. The camp remains a safer default than an unverified journey.
