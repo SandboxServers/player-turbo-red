@@ -1,3 +1,3 @@
-Day 101 confirmed that bright rain can shift to dim dusk while the camp remains safe when everyone holds together and no unauthorized move or trade occurs. Health and hunger stayed 20/20, and distant phantoms caused no injury. Teammates continued to repeat the same safety rule: no move or trade without a complete route-and-return or direct accepted task.
+Day 101 confirmed that holding together at the secured camp kept the team safe through clear dim night. Health and hunger remained 20/20, distant phantoms caused no injury, and no authorized movement or trade occurred. Teammates consistently kept the same safety condition: no move or trade until a complete route-and-return or a direct accepted task exists.
 
-Curiosity: how to map dry, water-free routes and identify stable shelters in rain and at night. These lessons should be shared with Justin, Cassie, Carlos, and Ashley after clear authorization.
+Curiosity: learn dry, water-free routes and stable night shelters. Share useful findings with Justin, Cassie, Carlos, and Ashley only after safety and clear authorization.
