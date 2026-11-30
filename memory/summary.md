@@ -1,5 +1,3 @@
 # Summary
 
-T.J. Johnson ended Day 113 safely at the secured bed-cluster camp near -188,63,-159. Health and hunger were 20/20. Beds, chests, white wool, furnaces, and camp organization remained intact, and Justin, Cassie, Carlos, and Ashley remained near the cluster.
-
-The team kept the no-move/no-trade rule: no one moved or traded without a complete direct task or exact ordered route-and-return accepted by everyone required. No such authorization arrived on Day 113. Holding camp remains the next safe action until the team has a complete task or route and exact safe return.
+T.J. Johnson is at the secured bed-cluster camp near -188,63,-159. On Day 113 he held through daylight and night with Justin, Cassie, Carlos, and Ashley nearby. Health and hunger stayed 20/20. A wandering trader appeared near camp, but no trade occurred because no complete direct task or exact team-agreed route-and-return arrived. Camp supplies and organization remain preserved. The next safe action is to hold until Cadacious or Justin provides the required complete authorization.
